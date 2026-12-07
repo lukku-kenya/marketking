@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0284c7"><link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="/tools/tools.css"><title>Chuo cha Bizna | Marketking</title></head><body>
+<header class="top"><a class="logo" href="/">market<span style="color:#000">King</span><i>.</i></a><nav><a href="/tools/jikuze.html" class="">Jikuze AI</a><a href="/tools/poster.html" class="">3D Poster</a><a href="/tools/academy.html" class="on">Academy</a><a href="/tools/qr.html" class="">QR Links</a><a href="/tools/lens.html" class="">MtaaLens</a></nav><button id="acct">Account</button></header>
+<main><div style="display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap"><div><h1 id="h">Chuo cha Bizna</h1></div><button class="btn alt" id="lang" style="margin:0;min-height:40px">Kiswahili</button></div>
+<p class="sub" id="sub"></p>
+<div class="card"><div style="display:flex;justify-content:space-between"><b id="rank"></b><b id="xp"></b></div><div style="height:12px;background:#e0f2fe;border-radius:8px;margin-top:8px"><div id="pb" style="height:12px;border-radius:8px;background:linear-gradient(90deg,#0284c7,#ef4444);width:0"></div></div></div>
+<div id="lessons"></div>
+<div class="card hide" id="cert"><h2 style="text-align:center;margin-top:0" id="ct"></h2><label id="nl" class="noprint"></label><input id="nm" class="noprint" maxlength="40">
+<div id="cp" style="text-align:center;border:6px double #0284c7;border-radius:16px;padding:30px 12px;margin-top:14px"><div class="muted" id="c1"></div><div id="cn" style="font-size:2rem;font-weight:800;margin:10px 0"></div><div id="c2"></div><div class="muted" id="cd" style="margin-top:12px"></div><div style="margin-top:12px;font-weight:800">market<span style="color:#000">King</span><span style="color:#ef4444">.</span></div></div>
+<button class="btn noprint" onclick="window.print()" id="pr"></button></div></main>
+<script src="/tools/tools.js"></script>
+<script>
+const L={
+ en:{h:"Chuo cha Bizna",sub:"5 short challenges. Answer right to earn XP and a certificate.",lang:"Kiswahili",xp:"XP",ok:"Correct! +20 XP",no:"Not quite. Try again (no XP).",done:"Done",ct:"🎉 Certificate unlocked",nl:"Name on certificate",c1:"This certifies that",c2:"completed the Marketking Business Basics course as",pr:"Print certificate",ranks:["Newcomer","Hustler","Mkubwa","Boss"]},
+ sw:{h:"Chuo cha Bizna",sub:"Changamoto 5 fupi. Jibu sawa upate XP na cheti.",lang:"English",xp:"XP",ok:"Sawa kabisa! +20 XP",no:"Bado. Jaribu tena (hakuna XP).",done:"Imekamilika",ct:"🎉 Cheti chako kiko tayari",nl:"Jina kwenye cheti",c1:"Hii inathibitisha kuwa",c2:"amemaliza kozi ya Misingi ya Biashara ya Marketking kama",pr:"Chapisha cheti",ranks:["Mchipukizi","Hustler","Mkubwa","Boss"]}};
+const Q=[
+ {t:["Separate business and personal money","Tenganisha pesa ya biashara na ya matumizi"],tip:["Use a separate M-Pesa Till or line for the business and pay yourself a fixed salary.","Tumia Till au laini tofauti ya biashara na ujilipe mshahara maalum."],
+  q:["Your shop earned KES 10,000 today. Best move?","Duka lako limeingiza KES 10,000 leo. Hatua bora ni ipi?"],
+  o:[["Spend it on personal needs","Record it, keep it in the business account, pay yourself your agreed salary","Lend it to a friend"],["Kuitumia kwa mahitaji binafsi","Kuiandika, kuiweka kwenye akaunti ya biashara na kujilipa mshahara uliokubaliwa","Kumkopesha rafiki"]],a:1},
+ {t:["Know your margin","Jua margin yako"],tip:["Margin = (price − cost) ÷ price.","Margin = (bei − gharama) ÷ bei."],
+  q:["You sell at KES 1,000 and it costs KES 700. What is your margin?","Unauza KES 1,000 na gharama ni KES 700. Margin ni ngapi?"],o:[["30%","70%","300%"],["30%","70%","300%"]],a:0},
+ {t:["Record every sale","Andika kila mauzo"],tip:["Your M-Pesa statement plus a simple notebook shows what really sells.","Statement ya M-Pesa na daftari rahisi vinaonyesha kinachouzika."],
+  q:["Why record every sale?","Kwa nini uandike kila mauzo?"],o:[["To know what makes money and what does not","Only for tax","It is not needed for small business"],["Kujua nini kinaleta faida na nini hakileti","Kwa ajili ya kodi pekee","Si lazima kwa biashara ndogo"]],a:0},
+ {t:["Protect your cash","Linda pesa zako"],tip:["Big orders can sink you if payment comes late. Ask for a deposit.","Oda kubwa inaweza kukuangusha malipo yakichelewa. Omba amana."],
+  q:["A client wants a big order but pays after 60 days. What protects your cash?","Mteja anataka oda kubwa lakini analipa baada ya siku 60. Nini kinalinda pesa zako?"],o:[["Ask for a deposit upfront","Deliver everything and wait","Reduce your price"],["Kuomba amana mapema","Kupeleka kila kitu na kusubiri","Kupunguza bei"]],a:0},
+ {t:["Sell again to happy customers","Wauzie tena wateja walioridhika"],tip:["Winning a new customer usually costs more than selling again to an existing one.","Kumpata mteja mpya kwa kawaida ni gharama kuliko kumuuzia tena wa zamani."],
+  q:["Cheapest way to get more sales?","Njia nafuu ya kupata mauzo zaidi ni ipi?"],o:[["Sell again to happy past customers on WhatsApp","Only buy more ads","Wait for customers"],["Kuwauzia tena wateja walioridhika kupitia WhatsApp","Kununua matangazo zaidi tu","Kusubiri wateja"]],a:0}];
+let lang="en",S={done:[],name:""};try{S=JSON.parse(localStorage.getItem("mk-acad"))||S;lang=localStorage.getItem("mk-alang")||"en"}catch(e){}
+const $=i=>document.getElementById(i),save=()=>{try{localStorage.setItem("mk-acad",JSON.stringify(S));localStorage.setItem("mk-alang",lang)}catch(e){}};
+function render(){const T=L[lang],i=lang==="sw"?1:0,xp=S.done.length*20;
+ $("h").textContent=T.h;$("sub").textContent=T.sub;$("lang").textContent=T.lang;$("rank").textContent="🏅 "+T.ranks[S.done.length===5?3:Math.min(2,Math.floor(S.done.length/2))];$("xp").textContent=xp+" "+T.xp;$("pb").style.width=xp+"%";
+ const box=$("lessons");box.innerHTML="";
+ Q.forEach((q,n)=>{const c=document.createElement("div");c.className="card";const d=S.done.includes(n);
+  const h=document.createElement("h3");h.style.margin="0";h.textContent=(d?"✅ ":(n+1)+". ")+q.t[i];const tp=document.createElement("p");tp.className="muted";tp.textContent=q.tip[i];c.append(h,tp);
+  if(!d){const qq=document.createElement("b");qq.textContent=q.q[i];c.appendChild(qq);const fb=document.createElement("div");
+   q.o[i].forEach((o,k)=>{const b=document.createElement("button");b.className="btn alt";b.style.cssText="display:flex;width:100%;margin:8px 0 0;justify-content:flex-start;text-align:left;height:auto;padding:12px 16px";b.textContent=o;
+    b.onclick=()=>{if(k===q.a){S.done.push(n);save();render()}else{fb.className="msg";fb.textContent=T.no}};c.appendChild(b)});c.appendChild(fb)}
+  box.appendChild(c)});
+ const full=S.done.length===5;$("cert").classList.toggle("hide",!full);
+ if(full){$("ct").textContent=T.ct;$("nl").textContent=T.nl;$("c1").textContent=T.c1;$("c2").textContent=T.c2+" "+T.ranks[3];$("pr").textContent=T.pr;$("nm").value=S.name;$("cn").textContent=S.name||"________";$("cd").textContent=new Date().toLocaleDateString("en-KE",{dateStyle:"long"})}}
+$("lang").onclick=()=>{lang=lang==="en"?"sw":"en";save();render()};
+$("nm").oninput=e=>{S.name=e.target.value;$("cn").textContent=S.name||"________";save()};
+render();
+</script></body></html>

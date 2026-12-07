@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0284c7"><link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="/tools/tools.css"><title>QR &amp; WhatsApp Links | Marketking</title></head><body>
+<header class="top"><a class="logo" href="/">market<span style="color:#000">King</span><i>.</i></a><nav><a href="/tools/jikuze.html" class="">Jikuze AI</a><a href="/tools/poster.html" class="">3D Poster</a><a href="/tools/academy.html" class="">Academy</a><a href="/tools/qr.html" class="on">QR Links</a><a href="/tools/lens.html" class="">MtaaLens</a></nav><button id="acct">Account</button></header>
+<main><h1>QR &amp; WhatsApp Links</h1><p class="sub">Make a trackable link and print-ready QR for posters, packaging and flyers. See how many people scan.</p>
+<div class="card"><label for="kind">Send people to</label><select id="kind"><option value="wa">My WhatsApp</option><option value="web">A website / page</option></select>
+<div id="wa"><label for="ph">WhatsApp number</label><input id="ph" inputmode="tel" placeholder="0712345678"><label for="msg">Pre-filled message</label><input id="msg" value="Hi, I saw your poster and I am interested."></div>
+<div id="web" class="hide"><label for="url">Page link</label><input id="url" inputmode="url" placeholder="https://yourbusiness.co.ke"></div>
+<label for="lab">Name this campaign</label><input id="lab" maxlength="80" placeholder="Westlands poster, June">
+<div class="row"><div><label for="us">Source</label><input id="us" placeholder="poster"></div><div><label for="um">Medium</label><input id="um" placeholder="qr"></div></div>
+<label for="uc">Campaign tag</label><input id="uc" placeholder="june-promo"><button class="btn" id="mk">Create link &amp; QR</button><p id="err"></p></div>
+<div id="res" class="card hide" style="text-align:center"><img id="qimg" alt="QR code" style="width:240px;max-width:70%"><p><b id="short"></b></p>
+<a class="btn" id="dl" download="qr.svg">Download SVG (print quality)</a> <button class="btn alt" onclick="window.print()">Print</button>
+<p class="muted">Scans go through your Marketking server, so keep it running (or use your public address) for as long as the poster is up.</p></div>
+<div class="card"><h3 style="margin-top:0">My links</h3><div id="list" class="muted">Sign in to see your links.</div></div></main>
+<script src="/tools/tools.js"></script>
+<script>
+const $=i=>document.getElementById(i);
+$("kind").onchange=()=>{$("wa").classList.toggle("hide",$("kind").value!=="wa");$("web").classList.toggle("hide",$("kind").value!=="web")};
+function target(){if($("kind").value==="web")return $("url").value.trim();
+ let p=$("ph").value.replace(/\D/g,"");if(p.length===10&&p[0]==="0")p="254"+p.slice(1);if(p.length===9)p="254"+p;
+ if(!/^254\d{9}$/.test(p))throw new Error("Use a Kenyan number like 0712345678");return "https://wa.me/"+p+"?text="+encodeURIComponent($("msg").value)}
+async function list(){if(!MK.key())return;try{const r=await MK.api("/api/qr"),box=$("list");box.innerHTML="";
+ if(!r.length){box.textContent="No links yet.";return}
+ r.forEach(l=>{const d=document.createElement("div");d.style.cssText="display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #e2e8f0";
+  const a=document.createElement("span");a.textContent=(l.label||l.code)+" · "+l.short;const c=document.createElement("b");c.textContent=l.clicks+" scans";d.append(a,c);box.appendChild(d)})}catch(e){}}
+$("mk").onclick=async e=>{const b=e.target,er=$("err");er.className="";er.textContent="";
+ if(!MK.key())return MK.signup(()=>$("mk").click());b.disabled=true;
+ try{const r=await MK.api("/api/qr",{target:target(),label:$("lab").value,utm_source:$("us").value,utm_medium:$("um").value,utm_campaign:$("uc").value});
+  $("qimg").src=r.svg;$("dl").href=r.svg;$("short").textContent=r.short;$("res").classList.remove("hide");list()}
+ catch(x){er.className="msg";er.textContent=x.message}b.disabled=false};
+list();
+</script></body></html>

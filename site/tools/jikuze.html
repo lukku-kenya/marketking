@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0284c7"><link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="/tools/tools.css"><title>Jikuze AI | Marketking</title></head><body>
+<header class="top"><a class="logo" href="/">market<span style="color:#000">King</span><i>.</i></a><nav><a href="/tools/jikuze.html" class="on">Jikuze AI</a><a href="/tools/poster.html" class="">3D Poster</a><a href="/tools/academy.html" class="">Academy</a><a href="/tools/qr.html" class="">QR Links</a><a href="/tools/lens.html" class="">MtaaLens</a></nav><button id="acct">Account</button></header>
+<main><h1>Jikuze AI</h1><p class="sub">Your business growth aid. Plan your capital, write ad hooks, and check your margins.</p>
+<div class="card"><div class="row"><div><label for="cap">Capital (KES)</label><input id="cap" type="number" inputmode="numeric" value="50000" min="1000"></div>
+<div><label for="biz">Business type</label><select id="biz"><option value="retail">Shop / retail</option><option value="food">Food &amp; drinks</option><option value="services">Services</option><option value="online">Online selling</option><option value="agri">Agribusiness</option></select></div></div>
+<label for="goal">Main goal</label><select id="goal"><option value="profit">Steady profit</option><option value="growth">Fast growth (more marketing)</option></select>
+<button class="btn" id="go">Build my plan</button><p id="err"></p></div>
+<div id="out" class="hide"><div class="card"><h3 style="margin-top:0">Where your money goes</h3><div id="alloc"></div></div>
+<div class="card"><h3 style="margin-top:0">90-day estimate</h3><div style="overflow-x:auto"><table id="sim"></table></div><p class="muted" id="ass"></p></div></div>
+<div class="card" id="hooks"><h3 style="margin-top:0">Ad hooks &amp; WhatsApp status</h3><div class="row"><div><label for="hp">Product</label><input id="hp" maxlength="80" placeholder="Fresh juice"></div><div><label for="ha">Who is it for</label><input id="ha" maxlength="60" placeholder="Students"></div></div>
+<label for="hl">Language</label><select id="hl"><option value="sheng">Sheng</option><option value="sw">Kiswahili</option><option value="en">English</option></select><button class="btn" id="hgo">Write hooks</button><p id="herr"></p><div id="hout"></div></div>
+<div class="card"><h3 style="margin-top:0">Margin check</h3><div class="row"><div><label for="mp">Selling price (KES)</label><input id="mp" type="number" inputmode="decimal" value="1500"></div><div><label for="mc">Your cost (KES)</label><input id="mc" type="number" inputmode="decimal" value="800"></div></div>
+<div class="row"><div><label for="md">Delivery (KES)</label><input id="md" type="number" inputmode="decimal" value="150"></div><div><label for="mf">Payment fee (%)</label><input id="mf" type="number" inputmode="decimal" step="0.1" value="0.5"></div></div><button class="btn" id="mgo">Check my margin</button><p id="merr"></p><div id="mout"></div></div>
+<div class="card noprint"><b>Want us to run it for you?</b><p class="muted">Start a 15-day free pilot with the Marketking team.</p><a class="btn" href="/#onboard">Claim free pilot</a></div></main><script src="/tools/tools.js"></script>
+<script>
+const NAMES={stock:"Stock / inputs",marketing:"Marketing",operations:"Operations (rent, staff, tools)",delivery_packaging:"Delivery & packaging",emergency:"Emergency cushion"};
+const kes=n=>"KES "+Number(n).toLocaleString("en-KE");
+document.getElementById("go").onclick=async e=>{const b=e.target,er=document.getElementById("err");er.textContent="";er.className="";b.disabled=true;
+ try{const r=await MK.api("/api/ai/driver",{capital:+document.getElementById("cap").value,business:document.getElementById("biz").value,goal:document.getElementById("goal").value});
+  const al=document.getElementById("alloc");al.innerHTML="";const max=Math.max(...Object.values(r.allocation));
+  Object.entries(r.allocation).forEach(([k,v],i)=>{const row=document.createElement("div");row.style.margin="10px 0";const l=document.createElement("div");l.className="muted";l.textContent=NAMES[k]+" · "+Math.round(r.shares[k]*100)+"%";
+   const bar=document.createElement("div");bar.className="bar"+(k==="marketing"?" r":k==="emergency"?" k":"");bar.style.width=Math.max(18,v/max*100)+"%";bar.textContent=kes(v);row.append(l,bar);al.appendChild(row)});
+  const t=document.getElementById("sim");t.innerHTML="<tr><th>Month<th>Orders<th>Revenue<th>Spend<th>Net<th>Cumulative</tr>";
+  r.months.forEach(m=>{const tr=t.insertRow();[m.month,m.orders,kes(m.revenue),kes(m.spend),kes(m.net),kes(m.cumulative)].forEach(x=>tr.insertCell().textContent=x)});
+  const a=r.assumptions;document.getElementById("ass").textContent="Assumes avg order "+kes(a.avg_order_kes)+", gross margin "+Math.round(a.gross_margin*100)+"%, "+kes(a.cost_per_customer_kes)+" to win a customer. "+r.note+" "+r.next_step;
+  document.getElementById("out").classList.remove("hide")}
+ catch(x){er.className="msg";er.textContent=x.message}b.disabled=false};
+</script>
+<script>
+const g=i=>document.getElementById(i),line=(t,b)=>{const d=document.createElement("div");d.style.cssText="padding:10px 0;border-bottom:1px solid #e2e8f0";d.textContent=t;if(b)d.style.fontWeight="700";return d};
+g("hgo").onclick=async e=>{const b=e.target,er=g("herr");er.className="";er.textContent="";b.disabled=true;
+ try{const r=await MK.api("/api/ai/hooks",{product:g("hp").value,audience:g("ha").value,lang:g("hl").value,n:4}),o=g("hout");o.innerHTML="";
+  r.hooks.forEach(h=>o.appendChild(line(h)));const s=line("WhatsApp status: "+r.status);s.style.color="#0369a1";o.appendChild(s);o.appendChild(line("DM script: "+r.dm))}
+ catch(x){er.className="msg";er.textContent=x.message}b.disabled=false};
+g("mgo").onclick=async e=>{const b=e.target,er=g("merr");er.className="";er.textContent="";b.disabled=true;
+ try{const r=await MK.api("/api/ai/margin",{price:+g("mp").value,cost:+g("mc").value,delivery:+g("md").value,fee_pct:+g("mf").value}),o=g("mout");o.innerHTML="";
+  o.appendChild(line("Profit per order: "+kes(r.profit)+" ("+r.margin_pct+"% margin)",1));o.appendChild(line("Spend at most "+kes(r.max_cost_per_sale)+" on ads to win one sale."));
+  if(r.breakeven_roas)o.appendChild(line("Break-even ROAS: "+r.breakeven_roas+"x. Below that, ads lose money."));if(r.losing_money){const m=line("You lose money on every order. Fix price or costs before running ads.",1);m.style.color="#991b1b";o.appendChild(m)}}
+ catch(x){er.className="msg";er.textContent=x.message}b.disabled=false};
+</script></body></html>

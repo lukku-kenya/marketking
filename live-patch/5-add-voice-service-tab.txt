@@ -1,0 +1,7 @@
+Add the 7th service so "Brand Voice Models" appears in the live tabs and in the brief form dropdown.
+1. In your live page find the service list:  var S=[ ... ];   Add a comma after the last item, then this line before the closing ];
+["Brand Voice Models","A custom voice for your brand, built for ads, phone menus (IVR), explainers and social video. Every voice model is made with the written consent of the voice owner, and you keep a clear licence for how it is used.","Audio"]
+2. Find the Swahili list:  var SW=[ ... ];   Same thing:
+["Miundo ya Sauti ya Chapa","Sauti ya kipekee kwa chapa yako, kwa matangazo, menyu za simu (IVR), video za maelezo na mitandao ya kijamii. Kila muundo wa sauti hutengenezwa kwa idhini ya maandishi ya mwenye sauti.","Sauti"]
+3. Find the tab image list:  var TABIMG=[ ... ];  and add this item at the end:  ["/img/tab-7.jpg","center"]
+4. Upload site/assets/tab-7.jpg to /img/tab-7.jpg on your host.

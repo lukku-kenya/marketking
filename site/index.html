@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" id="htmlRoot">
+<head>
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#0284c7"><link rel="apple-touch-icon" href="/assets/icon-192.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0284c7">
+<title>Marketking | 360° Marketing Agency, Nairobi</title>
+<meta name="description" content="Full-service 360° digital growth and marketing agency in Nairobi, Kenya: brand, media, web, data and PR under one roof.">
+<meta property="og:title" content="Marketking | Undeniable Presence. Unmatched Growth.">
+<meta property="og:description" content="A premier full-service 360° digital growth and marketing agency based in Nairobi, Kenya.">
+<meta property="og:url" content="https://marketking.co.ke">
+<meta property="og:type" content="website">
+<script>if("IntersectionObserver" in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js-reveal")</script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style type="text/tailwindcss">
+@layer components{
+ .card{@apply bg-white border border-sky-100 rounded-3xl p-6 sm:p-8 shadow-lg}
+ .badge{@apply inline-block text-xs font-extrabold tracking-wide text-sky-700 bg-sky-100 px-3.5 py-1.5 rounded-full border border-sky-200}
+ .h2{@apply text-2xl sm:text-4xl font-extrabold mt-3 text-slate-900}
+ .sec{@apply py-14 sm:py-24 border-b border-sky-100}
+ .inp{@apply w-full bg-sky-50/40 border border-slate-300 rounded-2xl px-4 py-3.5 text-base min-h-[48px] focus:outline-none focus:border-sky-600}
+ .lbl{@apply block text-xs font-bold uppercase tracking-wider mb-2 text-slate-700}
+ .claim{@apply w-full bg-white active:bg-sky-600 hover:bg-sky-600 hover:text-white active:text-white text-sky-800 border border-sky-300 font-bold min-h-[48px] py-3 rounded-xl text-center text-sm transition-all flex items-center justify-center}
+ .navl{@apply block px-4 py-3.5 min-h-[48px] rounded-xl font-semibold text-slate-800 active:bg-sky-100}
+}
+</style>
+<style>
+ :root{color-scheme:light;box-sizing:border-box}
+ body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;-webkit-tap-highlight-color:transparent;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ @media(min-width:768px){body{padding-bottom:0}}
+ html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+ :focus-visible{outline:3px solid #0284c7;outline-offset:2px}
+ .bg-dot-texture{background-image:radial-gradient(rgba(2,132,199,.15) 1.5px,transparent 1.5px);background-size:28px 28px}
+ .glass{background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+ @keyframes gf{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+ .animate-gradient{background-size:200% 200%;animation:gf 12s ease infinite}
+ #tabNav{scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ #tabNav::-webkit-scrollbar{display:none}
+ details>summary{list-style:none;min-height:44px}
+ details>summary::-webkit-details-marker{display:none}
+ details[open] .chev{transform:rotate(180deg)}
+
+ /* Textured backgrounds: fine grid + paper grain, alternating with dot matrix */
+ :root{
+  --grid:rgba(2,132,199,.09);--dot:rgba(2,132,199,.22);
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+ }
+ main>section,footer{position:relative;isolation:isolate}
+ main>section::before,footer::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background-image:var(--grain),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:160px 160px,40px 40px,40px 40px;background-position:0 0,-1px -1px,-1px -1px}
+ main>section:nth-of-type(even)::before{background-image:var(--grain),radial-gradient(var(--dot) 1.4px,transparent 1.4px);background-size:160px 160px,26px 26px;background-position:0 0,0 0}
+ #top>section:first-child::before{-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 25%,transparent 85%);mask-image:radial-gradient(ellipse at 50% 40%,#000 25%,transparent 85%)}
+ footer::before{background-image:var(--grain),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:160px 160px,40px 40px,40px 40px}
+
+ /* iOS-style glass tabs */
+ .glass-tabs,.glass-panel{background:rgba(255,255,255,.42);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid rgba(255,255,255,.85);box-shadow:0 10px 30px rgba(15,23,42,.10),inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(15,23,42,.05)}
+ .glass-tabs{border-radius:26px;padding:6px}
+ .glass-panel{background:rgba(255,255,255,.55);border-radius:28px}
+ .tab{flex-shrink:0;scroll-snap-align:start;min-height:44px;padding:0 18px;border-radius:20px;font-size:14px;font-weight:700;color:#334155;background:transparent;border:1px solid transparent;transition:background .25s,box-shadow .25s,color .25s,transform .15s;white-space:nowrap}
+ .tab:active{transform:scale(.96)}
+ .tab-off:hover{background:rgba(255,255,255,.45)}
+ .tab-on{color:#0f172a;background:linear-gradient(180deg,rgba(255,255,255,.98),rgba(255,255,255,.72));border-color:rgba(255,255,255,.95);box-shadow:0 3px 10px rgba(15,23,42,.16),inset 0 1px 0 #fff}
+ @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass-tabs,.glass-panel{background:rgba(255,255,255,.92)}}
+
+ /* Glass action dock (mobile) */
+ .dock{background:rgba(255,255,255,.28);-webkit-backdrop-filter:blur(26px) saturate(190%);backdrop-filter:blur(26px) saturate(190%);border-top:1px solid rgba(255,255,255,.75);border-radius:26px 26px 0 0;box-shadow:0 -8px 30px rgba(15,23,42,.10),inset 0 1px 0 rgba(255,255,255,.9)}
+ .dock-btn{min-height:52px;border-radius:18px;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;gap:6px;color:#0f172a;-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border:1px solid rgba(255,255,255,.7);box-shadow:0 4px 14px rgba(15,23,42,.08),inset 0 1px 0 rgba(255,255,255,.85);transition:background .25s,box-shadow .25s,transform .15s,border-color .25s}
+ .dock-call{background:rgba(255,255,255,.40)}
+ .dock-wa{background:rgba(16,185,129,.22)}
+ .dock-brief{background:rgba(2,132,199,.20)}
+ .dock-btn:active{transform:scale(.96);box-shadow:0 1px 4px rgba(15,23,42,.10),inset 0 1px 0 rgba(255,255,255,.7)}
+ @media(hover:hover){.dock-btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.95);box-shadow:0 8px 20px rgba(15,23,42,.14),inset 0 1px 0 #fff}
+  .dock-call:hover{background:rgba(255,255,255,.65)}.dock-wa:hover{background:rgba(16,185,129,.38)}.dock-brief:hover{background:rgba(2,132,199,.34)}}
+ @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.dock{background:rgba(255,255,255,.95)}}
+
+ /* Polish: reveal, nav spy, back-to-top, stats */
+ .js-reveal .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+ .js-reveal .reveal.in{opacity:1;transform:none}
+ header nav a.active{color:#0f172a;box-shadow:inset 0 -2px 0 #0284c7}
+ .navl.active{background:#f1f5f9}
+ .totop{position:fixed;right:14px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:45;width:44px;height:44px;border-radius:50%;font-size:18px;font-weight:800;color:#0f172a;background:rgba(255,255,255,.5);-webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%);border:1px solid rgba(255,255,255,.85);box-shadow:0 6px 18px rgba(15,23,42,.14),inset 0 1px 0 #fff;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .3s,transform .3s,background .25s}
+ .totop.show{opacity:1;pointer-events:auto;transform:none}
+ @media(min-width:768px){.totop{right:24px;bottom:96px}.totop:hover{background:rgba(255,255,255,.8)}}
+
+ /* Offer ticker */
+ .ticker{background:#0a0a0a;color:#fff;overflow:hidden;border-bottom:1px solid #262626}
+ .ticker-track{display:flex;width:max-content;animation:tick 28s linear infinite}
+ .ticker:hover .ticker-track,.ticker:focus-within .ticker-track,.ticker:active .ticker-track{animation-play-state:paused}
+ .ticker-group{display:flex;align-items:center;flex-shrink:0}
+ .ticker-item{display:inline-flex;align-items:center;gap:14px;padding:0 18px;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+ .ticker-item b{color:#fde047}
+ .ticker-item i{font-style:normal;color:#737373}
+ @keyframes tick{to{transform:translateX(-50%)}}
+ @media(min-width:640px){.ticker-item{font-size:14px;padding:0 26px}}
+ /* editorial divider under every section heading block */
+ .h2::after{content:"";display:block;width:56px;height:4px;margin:14px auto 0;border-radius:4px;background:linear-gradient(90deg,#0284c7,#4f46e5)}
+ #stacks .h2::after{margin-left:0}
+ /* Service tab pictures */
+ #tabPanel{isolation:isolate}
+ #tabBg{z-index:0;pointer-events:none}
+ #tabBg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:tbIn .6s ease both}
+ #tabBg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.78) 0%,rgba(255,255,255,.60) 55%,rgba(255,255,255,.36) 100%)}
+ #tabContent{z-index:1}
+ @keyframes tbIn{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+ /* Logo build window */
+ #lbStage{position:relative;width:100%;aspect-ratio:2150/790;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(15,23,42,.18);border:1px solid #e2e8f0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+ #lb-bp{position:absolute;inset:0;background-color:#0b2a4a;background-image:linear-gradient(rgba(125,211,252,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(125,211,252,.13) 1px,transparent 1px),linear-gradient(rgba(125,211,252,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(125,211,252,.07) 1px,transparent 1px);background-size:100px 100px,100px 100px,20px 20px,20px 20px;box-shadow:inset 0 0 120px rgba(0,0,0,.45)}
+ #lbStage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+ #lb-tag{position:absolute;left:12px;top:10px;font:700 11px/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:#bae6fd;transition:color .3s;pointer-events:none}
+ #lb-tag.done{color:#0f172a}
+ @media(prefers-reduced-motion:reduce){.animate-gradient{animation:none!important}html{scroll-behavior:auto!important}}
+</style>
+<style id="mk-stand-out">
+:root{--mk-sky:#0284c7;--mk-red:#ef4444;--mk-ink:#0f172a}
+html{scroll-behavior:smooth}
+.card,.glass{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s}
+@media(hover:hover){.card:hover{transform:translateY(-6px);box-shadow:0 25px 50px -12px rgba(2,132,199,.28);border-color:#38bdf8}}
+.h2{letter-spacing:-.02em}
+.h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin:.6rem auto 0;background:linear-gradient(90deg,var(--mk-sky),var(--mk-red))}
+.text-left .h2::after,.h2.text-left::after{margin-left:0}
+header nav a.active{color:var(--mk-sky);box-shadow:inset 0 -3px 0 var(--mk-red)}
+button[type=submit],.mk-cta{background-image:linear-gradient(135deg,#0284c7,#0369a1)!important;transition:transform .2s,box-shadow .2s}
+button[type=submit]:hover,.mk-cta:hover{transform:translateY(-2px);box-shadow:0 18px 30px -10px rgba(2,132,199,.55)}
+.mk-trust{background:var(--mk-ink);color:#fff;overflow:hidden;border-bottom:3px solid var(--mk-red)}
+.mk-trust div{display:flex;gap:3rem;width:max-content;padding:.9rem 0;animation:mkmq 32s linear infinite;font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.mk-trust span::before{content:"●";color:var(--mk-red);margin-right:.7rem;font-size:.6rem;vertical-align:middle}
+@keyframes mkmq{to{transform:translateX(-50%)}}
+.mk-pilot{background:radial-gradient(circle at 15% 10%,#0ea5e9 0,transparent 45%),radial-gradient(circle at 90% 90%,rgba(239,68,68,.35) 0,transparent 40%),var(--mk-ink);color:#fff}
+.mk-pilot .pill{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:1.25rem;padding:1.25rem}
+.mk-calc input{width:100%;border:1px solid #cbd5e1;border-radius:1rem;padding:.8rem 1rem;min-height:48px;font-size:1rem;background:#f0f9ff}
+.mk-calc input:focus{outline:none;border-color:var(--mk-sky)}
+.mk-res{border-radius:1.25rem;padding:1.25rem;text-align:center;background:var(--mk-ink);color:#fff}
+@media(prefers-reduced-motion:reduce){.mk-trust div{animation:none}.card:hover{transform:none}}
+</style>
+<style id="mk-fun">
+.mk-rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}.mk-in{opacity:1;transform:none}
+.mk-rot{font-size:1.15rem;font-weight:700;color:#334155;margin-top:.9rem;min-height:1.7em}.mk-rot b{color:#ef4444}.mk-caret{display:inline-block;width:2px;height:1.1em;background:#0284c7;margin-left:3px;vertical-align:-.15em;animation:mkbl 1s steps(1) infinite}
+@keyframes mkbl{50%{opacity:0}}
+.mk-hero{position:relative;overflow:hidden}.mk-hero>*:not(.mk-float){position:relative;z-index:1}
+.mk-float{position:absolute;z-index:0;font-size:2rem;opacity:.35;pointer-events:none;animation:mkfl 9s ease-in-out infinite}
+@keyframes mkfl{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-34px) rotate(8deg)}}
+.tab:nth-child(1)::before{content:"🎨 "}.tab:nth-child(2)::before{content:"📺 "}.tab:nth-child(3)::before{content:"💻 "}.tab:nth-child(4)::before{content:"🤖 "}.tab:nth-child(5)::before{content:"📰 "}.tab:nth-child(6)::before{content:"🎪 "}.tab:nth-child(7)::before{content:"🎙️ "}
+.tab:hover{animation:mkwig .45s}@keyframes mkwig{25%{transform:rotate(-3deg) scale(1.05)}75%{transform:rotate(3deg) scale(1.05)}}
+.mk-prog{height:4px;width:0;max-width:48rem;margin:-14px auto 20px;border-radius:4px;background:linear-gradient(90deg,#0284c7,#ef4444)}@keyframes mkprog{to{width:100%}}
+.mk-logos{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mk-logos-track{display:flex;gap:4rem;width:max-content;align-items:center;animation:mkmq 30s linear infinite}.mk-logos:hover .mk-logos-track{animation-play-state:paused}
+.mk-logo{height:64px;display:flex;align-items:center;filter:grayscale(1);opacity:.7;transition:.3s}.mk-logo:hover{filter:none;opacity:1;transform:scale(1.12)}.mk-logo img{height:100%;width:auto;max-width:170px;object-fit:contain}
+.mk-word{font-weight:900;font-size:1.5rem;letter-spacing:-.02em;color:#0f172a;white-space:nowrap}
+.mk-gift{max-width:44rem;margin:0 auto 2rem;text-align:center;font-weight:700;color:#0c4a6e;background:linear-gradient(90deg,#e0f2fe,#fee2e2);border:2px dashed #0284c7;border-radius:1.25rem;padding:1rem 1.25rem;animation:mkpulse 2.4s ease-in-out infinite}
+@keyframes mkpulse{50%{transform:scale(1.02)}}
+.mk-wave{display:flex;gap:4px;align-items:center;height:56px}.mk-wave i{display:block;width:6px;height:10px;border-radius:4px;background:#38bdf8;transition:height .2s}.mk-wave.talking i{animation:mkbar .6s ease-in-out infinite alternate}
+.mk-wave i:nth-child(3n){background:#ef4444}.mk-wave i:nth-child(2n){animation-delay:.15s}.mk-wave i:nth-child(3n){animation-delay:.3s}@keyframes mkbar{to{height:52px}}
+@media(prefers-reduced-motion:reduce){.mk-float,.mk-logos-track,.mk-gift,.tab:hover,.mk-caret{animation:none}.mk-rv{opacity:1;transform:none}}
+</style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-sky-500 selection:text-white overflow-x-hidden">
+
+<div id="scrollProgress" class="fixed top-0 left-0 h-1.5 bg-gradient-to-r from-sky-500 to-indigo-600 z-[100]" style="width:0%"></div>
+
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-sky-100 shadow-sm" style="padding-top:env(safe-area-inset-top,0px)">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-2">
+  <a href="#top" class="flex items-center gap-2.5 min-w-0">
+   <img src="your-logo.png" alt="Marketking logo" width="40" height="40" class="h-9 sm:h-10 w-auto rounded-xl object-contain bg-sky-950 p-1" onerror="this.style.display='none'">
+   <span class="flex flex-col min-w-0">
+    <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 leading-none">market<span class="text-black">King</span><span class="text-red-500">.</span></span>
+    <span class="hidden sm:block text-[11px] uppercase tracking-wider text-sky-800 font-bold mt-1">Undeniable Presence. Unmatched Growth.</span>
+   </span>
+  </a>
+  <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slate-700" aria-label="Main">
+   <a href="#approach" class="hover:text-sky-600">Why Us</a><a href="#services" class="hover:text-sky-600">Services</a><a href="#roi" class="hover:text-sky-600">Growth Planner</a><a href="#giveaway" class="hover:text-sky-600">Free Tools</a><a href="#team" class="hover:text-sky-600">Our Crew</a><a href="#stacks" class="hover:text-sky-600">Stacks</a><a href="#faq" class="hover:text-sky-600">FAQ</a>
+  </nav>
+  <div class="flex items-center gap-2">
+   <button type="button" id="langToggle" class="w-11 h-11 rounded-xl bg-sky-100 text-sky-900 text-xs font-extrabold" aria-label="Switch language between English and Kiswahili">SW</button>
+   <a href="tel:+254794723064" class="hidden md:inline-flex items-center min-h-[44px] text-sm font-bold bg-sky-100 text-sky-900 px-4 rounded-full border border-sky-200">📞 0794 723 064</a>
+   <a href="#onboard" class="hidden sm:inline-flex items-center min-h-[44px] bg-sky-600 text-white font-bold text-sm px-5 rounded-xl shadow-lg shadow-sky-600/30">Start a project</a>
+   <button type="button" id="menuBtn" class="lg:hidden w-11 h-11 rounded-xl bg-slate-900 text-white text-xl" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">☰</button>
+  </div>
+ </div>
+ <nav id="mobileNav" class="hidden lg:hidden border-t border-sky-100 bg-white px-3 py-3 max-h-[calc(100dvh-4rem)] overflow-y-auto" aria-label="Mobile">
+  <a href="#approach" class="navl">Why us</a><a href="#services" class="navl">Services</a><a href="#roi" class="navl">Growth planner</a><a href="#giveaway" class="navl">Free tools</a><a href="#team" class="navl">Our crew</a><a href="#stacks" class="navl">Stacks case study</a><a href="#faq" class="navl">FAQ</a>
+  <a href="https://wa.me/254794723064?text=Hello%20Marketking,%20I%27d%20like%20to%20book%20a%20call.%20What%20times%20are%20available%3F" target="_blank" rel="noopener" class="navl">📅 Book a call</a>
+  <a href="#onboard" class="mt-2 flex items-center justify-center min-h-[48px] rounded-xl bg-sky-600 text-white font-bold">Start a project</a>
+ </nav>
+</header>
+
+<a href="#onboard" class="ticker block" aria-label="50% off for Black Friday. Tap to start a project.">
+ <div class="ticker-track py-2.5">
+  <div class="ticker-group"><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span></div>
+  <div class="ticker-group" aria-hidden="true"><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span><span class="ticker-item"><b>50% OFF</b><i>✦</i><span>BLACK FRIDAY</span><i>✦</i></span></div>
+ </div>
+</a>
+
+<main id="top">
+<section class="pt-12 sm:pt-28 pb-14 sm:pb-24 bg-white border-b border-sky-100">
+ <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center">
+  <span class="inline-flex flex-wrap justify-center items-center gap-x-2 px-4 py-1.5 rounded-full text-xs font-bold bg-white/90 text-sky-800 border border-sky-200 mb-6">
+   <span class="w-2 h-2 rounded-full bg-sky-600"></span> Nairobi, Kenya 🇰🇪 <span id="nairobiTime" class="font-normal"></span>
+  </span>
+  <div id="logoWrap" class="mt-5 mb-6 sm:mb-8 flex justify-center w-full max-w-3xl mx-auto"><div id="lbStage" role="button" tabindex="0" aria-label="marketKing logo being built from a blueprint. Tap to replay."><div id="lb-bp"></div>
+ <svg id="lb-svg" focusable="false" viewBox="-70 470 2150 790" role="img" aria-label="Animation of the marketKing logo being constructed from a blueprint to the finished logo">
+  <defs>
+   <pattern id="lb-hatch" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="16" stroke="#7dd3fc" stroke-width="4" opacity=".6"/></pattern>
+   <clipPath id="lb-cPourC"><rect id="lb-rPourC" x="0" y="0" width="0" height="0"/></clipPath>
+   <clipPath id="lb-cPourW"><rect id="lb-rPourW" x="620" y="1030" width="1100" height="0"/></clipPath>
+   <clipPath id="lb-cScan"><rect id="lb-rScan" x="620" y="760" width="0" height="280"/></clipPath>
+   <clipPath id="lb-cTag"><rect id="lb-rTag" x="600" y="1020" width="0" height="80"/></clipPath>
+  </defs>
+
+  <g id="lb-guides" fill="none" stroke="#7dd3fc" stroke-width="2" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="22">
+   <line class="gl" x1="-70" y1="963" x2="2080" y2="963"/>
+   <line class="gl" x1="-70" y1="860" x2="2080" y2="860"/>
+   <line class="gl" x1="-70" y1="791" x2="2080" y2="791"/>
+   <line class="gl" x1="350" y1="500" x2="350" y2="1240"/>
+   <line class="gl" x1="63" y1="908" x2="1760" y2="908" stroke-dasharray="10 12" opacity=".6"/>
+   <g class="gl" id="lb-dimW"><line x1="423" y1="1150" x2="1712" y2="1150"/><line x1="423" y1="1134" x2="423" y2="1166"/><line x1="1712" y1="1134" x2="1712" y2="1166"/></g>
+   <g id="lb-glabels" fill="#7dd3fc" stroke="none">
+    <text x="-50" y="953">BASELINE</text><text x="-50" y="850">X-HEIGHT</text><text x="-50" y="781">ASCENDER</text>
+    <text x="1000" y="1138" text-anchor="middle">W 1,289 PX</text><text x="364" y="520">CENTRE AXIS</text>
+   </g>
+   <g transform="translate(1590,1130)" stroke="#7dd3fc"><rect width="470" height="96" fill="none"/><line x1="0" y1="48" x2="470" y2="48"/><line x1="300" y1="48" x2="300" y2="96"/>
+    <text x="14" y="34" fill="#7dd3fc" stroke="none">MARKETKING / LOGO</text><text x="14" y="82" fill="#7dd3fc" stroke="none">SET-OUT PLAN</text><text x="314" y="82" fill="#7dd3fc" stroke="none">REV A</text></g>
+  </g>
+
+  <circle id="lb-cHatch" cx="350" cy="908" r="287" fill="url(#lb-hatch)" opacity="0"/>
+  <circle id="lb-cOut" cx="350" cy="908" r="287" fill="none" stroke="#7dd3fc" stroke-width="4" transform="rotate(-90 350 908)"/>
+  <g id="lb-compass" stroke="#fde047" fill="none" stroke-width="3"><line id="lb-rad" x1="350" y1="908" x2="350" y2="621"/><circle id="lb-tip" cx="350" cy="621" r="7" fill="#fde047" stroke="none"/><path d="M336 908h28M350 894v28"/></g>
+
+  <g id="lb-pourC" clip-path="url(#lb-cPourC)"><circle cx="350" cy="908" r="287" fill="#3c3b39"/><path d="M597.5 970.0 L597.5 903.0 L596.5 892.0 L594.4 885.0 L591.0 879.3 L586.0 874.0 L580.0 869.9 L572.0 866.6 L564.0 864.9 L557.0 864.5 L549.0 865.6 L543.0 867.7 L536.0 871.6 L524.0 882.8 L522.6 882.0 L519.3 877.0 L513.0 871.6 L503.0 866.8 L495.0 865.0 L486.0 864.6 L476.0 866.7 L466.0 871.8 L459.0 877.7 L457.9 877.0 L457.9 868.0 L457.0 867.5 L422.5 868.0 L423.0 970.5 L457.9 970.0 L457.9 911.0 L458.6 905.0 L460.8 900.0 L465.0 895.5 L469.0 893.6 L474.0 893.1 L480.0 893.6 L485.0 896.0 L488.2 899.0 L491.5 906.0 L492.4 912.0 L492.4 970.0 L493.0 970.5 L527.6 970.0 L527.7 910.0 L528.7 904.0 L532.0 898.1 L535.0 895.5 L539.0 893.6 L544.0 893.0 L550.0 893.7 L554.7 896.0 L559.3 901.0 L561.4 906.0 L562.2 912.0 L562.2 970.0Z" fill="#fff" fill-rule="evenodd"/></g>
+
+  <g id="lb-word">
+   <path id="lb-wHatch" d="M1008.7 963.0 L955.6 910.0 L1003.8 861.0 L958.0 860.6 L923.0 895.5 L922.1 895.0 L922.0 791.8 L921.0 790.8 L887.0 790.8 L886.4 792.0 L886.4 963.0 L922.1 963.0 L922.0 924.0 L923.0 923.4 L963.0 963.3ZM1368.2 963.0 L1291.6 876.0 L1357.3 799.0 L1357.3 798.0 L1312.0 798.2 L1256.0 864.6 L1255.3 863.0 L1255.0 798.1 L1218.0 797.8 L1217.4 800.0 L1217.4 963.0 L1255.3 963.0 L1255.3 895.0 L1256.0 894.2 L1316.0 963.0ZM1400.4 838.0 L1404.9 836.0 L1408.7 833.0 L1413.2 827.0 L1415.3 819.0 L1414.4 812.0 L1411.4 806.0 L1404.9 800.0 L1399.0 797.5 L1389.0 797.6 L1384.0 799.6 L1381.0 801.8 L1375.6 808.0 L1373.6 813.0 L1373.6 823.0 L1377.8 831.0 L1384.0 836.4 L1389.0 838.4 L1394.0 838.9ZM1185.4 966.0 L1198.0 963.4 L1205.1 960.0 L1196.5 932.0 L1189.0 934.4 L1184.0 933.5 L1180.8 929.0 L1179.6 921.0 L1179.6 888.0 L1201.4 887.0 L1201.4 861.0 L1179.5 860.0 L1179.0 822.0 L1145.0 822.0 L1143.8 823.0 L1143.8 860.0 L1129.0 861.0 L1129.0 887.0 L1143.8 888.0 L1143.8 927.0 L1144.6 936.0 L1147.9 948.0 L1151.9 955.0 L1157.0 960.1 L1165.0 964.3 L1174.0 966.3ZM699.2 966.0 L708.0 964.1 L714.0 961.5 L719.0 958.4 L726.0 952.3 L726.6 953.0 L727.0 963.3 L761.9 963.0 L761.9 861.0 L727.0 860.5 L726.4 861.0 L726.0 869.9 L719.0 864.6 L711.0 860.6 L704.0 858.6 L692.0 857.5 L682.0 858.5 L672.0 861.6 L663.0 866.8 L656.0 873.1 L649.8 881.0 L644.7 891.0 L642.0 902.0 L641.3 912.0 L642.8 926.0 L644.7 933.0 L649.7 943.0 L656.0 951.1 L662.0 956.5 L669.0 961.1 L682.0 965.5 L691.0 966.5ZM821.7 963.0 L821.7 910.0 L822.5 905.0 L824.8 899.0 L827.4 895.0 L831.0 891.8 L838.0 888.9 L849.0 888.9 L856.0 890.7 L861.0 893.7 L875.4 866.0 L876.2 864.0 L874.0 862.5 L867.0 859.6 L859.0 857.8 L852.0 857.6 L845.0 858.7 L834.0 863.6 L827.5 869.0 L822.0 875.1 L821.7 861.0 L821.0 860.5 L786.2 861.0 L786.2 963.0ZM1073.3 966.0 L1089.0 963.4 L1099.0 959.2 L1106.8 954.0 L1113.0 948.2 L1119.0 940.0 L1094.0 927.0 L1086.7 933.0 L1081.0 936.3 L1069.0 938.2 L1062.0 937.3 L1054.0 933.5 L1049.4 929.0 L1046.7 923.0 L1046.8 917.0 L1120.0 916.8 L1121.0 916.0 L1121.2 912.0 L1120.4 901.0 L1117.2 889.0 L1111.4 878.0 L1106.0 871.9 L1098.0 865.8 L1090.0 861.8 L1079.0 858.7 L1066.0 857.5 L1054.0 858.7 L1041.0 862.9 L1033.0 867.5 L1025.3 874.0 L1019.9 880.0 L1014.7 888.0 L1010.6 899.0 L1009.1 912.0 L1009.7 921.0 L1011.6 929.0 L1017.7 941.0 L1025.3 950.0 L1033.0 956.5 L1041.0 961.2 L1054.0 965.4 L1064.0 966.4ZM1547.5 963.0 L1547.2 890.0 L1543.4 878.0 L1536.4 869.0 L1532.0 865.7 L1524.0 861.7 L1518.0 859.6 L1508.0 857.8 L1499.0 857.8 L1488.0 860.5 L1480.2 865.0 L1473.0 871.1 L1472.0 860.6 L1436.6 861.0 L1437.0 963.4 L1472.3 963.0 L1472.8 901.0 L1475.7 895.0 L1481.0 889.7 L1488.1 886.0 L1493.0 885.3 L1498.0 885.7 L1503.0 887.8 L1507.4 892.0 L1511.4 900.0 L1511.9 963.0ZM1631.6 1018.0 L1643.0 1016.3 L1652.0 1013.4 L1660.0 1009.3 L1667.0 1004.3 L1672.3 999.0 L1677.0 992.0 L1680.2 985.0 L1682.4 976.0 L1683.1 965.0 L1683.1 863.0 L1683.1 861.0 L1682.0 860.3 L1648.0 860.3 L1647.0 869.4 L1639.0 863.6 L1633.0 860.7 L1623.0 857.9 L1606.0 857.7 L1597.0 859.7 L1590.0 862.7 L1584.0 866.6 L1576.8 873.0 L1570.7 881.0 L1565.8 891.0 L1563.6 899.0 L1562.6 907.0 L1562.5 916.0 L1563.6 925.0 L1565.8 933.0 L1570.8 943.0 L1577.0 950.9 L1583.0 956.5 L1589.0 960.4 L1598.0 964.3 L1613.0 966.5 L1627.0 965.5 L1636.0 963.3 L1642.0 960.4 L1647.0 956.5 L1647.5 959.0 L1647.0 968.0 L1645.1 975.0 L1640.0 981.3 L1633.0 985.4 L1627.0 987.1 L1622.0 987.5 L1615.0 987.1 L1608.0 985.4 L1602.0 982.5 L1594.0 974.6 L1567.0 987.7 L1565.4 989.0 L1565.7 990.0 L1569.7 997.0 L1575.0 1003.3 L1581.0 1008.2 L1588.0 1012.1 L1597.0 1015.4 L1606.0 1017.3 L1621.0 1018.5ZM1411.5 963.0 L1411.5 861.0 L1376.0 860.7 L1375.8 963.0ZM1085.0 897.4 L1048.0 897.3 L1047.4 896.0 L1047.7 893.0 L1049.5 889.0 L1053.0 885.0 L1059.0 881.8 L1068.0 880.6 L1074.0 881.7 L1080.0 885.0 L1083.0 888.4 L1085.3 893.0 L1086.1 896.0ZM704.0 936.2 L696.0 935.4 L691.0 933.4 L686.0 929.6 L681.7 924.0 L679.8 919.0 L679.1 912.0 L680.7 903.0 L682.6 899.0 L686.0 894.6 L691.0 890.8 L696.0 888.7 L703.0 887.7 L710.0 888.7 L715.0 890.7 L720.0 894.5 L724.3 900.0 L726.3 905.0 L727.2 912.0 L726.3 919.0 L724.4 924.0 L720.6 929.0 L715.0 933.4 L710.0 935.4ZM1625.0 936.2 L1617.0 935.3 L1612.0 933.4 L1607.0 929.6 L1602.8 924.0 L1601.6 921.0 L1600.2 912.0 L1601.7 903.0 L1603.5 899.0 L1607.0 894.5 L1614.0 889.7 L1624.0 887.5 L1632.0 888.7 L1636.0 890.5 L1641.0 894.2 L1646.3 902.0 L1648.3 912.0 L1647.4 919.0 L1645.4 924.0 L1641.6 929.0 L1636.0 933.4 L1631.0 935.4Z" fill="url(#lb-hatch)" fill-rule="evenodd" clip-path="url(#lb-cScan)" opacity="0"/>
+   <path id="lb-wOut" d="M1008.7 963.0 L955.6 910.0 L1003.8 861.0 L958.0 860.6 L923.0 895.5 L922.1 895.0 L922.0 791.8 L921.0 790.8 L887.0 790.8 L886.4 792.0 L886.4 963.0 L922.1 963.0 L922.0 924.0 L923.0 923.4 L963.0 963.3ZM1368.2 963.0 L1291.6 876.0 L1357.3 799.0 L1357.3 798.0 L1312.0 798.2 L1256.0 864.6 L1255.3 863.0 L1255.0 798.1 L1218.0 797.8 L1217.4 800.0 L1217.4 963.0 L1255.3 963.0 L1255.3 895.0 L1256.0 894.2 L1316.0 963.0ZM1400.4 838.0 L1404.9 836.0 L1408.7 833.0 L1413.2 827.0 L1415.3 819.0 L1414.4 812.0 L1411.4 806.0 L1404.9 800.0 L1399.0 797.5 L1389.0 797.6 L1384.0 799.6 L1381.0 801.8 L1375.6 808.0 L1373.6 813.0 L1373.6 823.0 L1377.8 831.0 L1384.0 836.4 L1389.0 838.4 L1394.0 838.9ZM1185.4 966.0 L1198.0 963.4 L1205.1 960.0 L1196.5 932.0 L1189.0 934.4 L1184.0 933.5 L1180.8 929.0 L1179.6 921.0 L1179.6 888.0 L1201.4 887.0 L1201.4 861.0 L1179.5 860.0 L1179.0 822.0 L1145.0 822.0 L1143.8 823.0 L1143.8 860.0 L1129.0 861.0 L1129.0 887.0 L1143.8 888.0 L1143.8 927.0 L1144.6 936.0 L1147.9 948.0 L1151.9 955.0 L1157.0 960.1 L1165.0 964.3 L1174.0 966.3ZM699.2 966.0 L708.0 964.1 L714.0 961.5 L719.0 958.4 L726.0 952.3 L726.6 953.0 L727.0 963.3 L761.9 963.0 L761.9 861.0 L727.0 860.5 L726.4 861.0 L726.0 869.9 L719.0 864.6 L711.0 860.6 L704.0 858.6 L692.0 857.5 L682.0 858.5 L672.0 861.6 L663.0 866.8 L656.0 873.1 L649.8 881.0 L644.7 891.0 L642.0 902.0 L641.3 912.0 L642.8 926.0 L644.7 933.0 L649.7 943.0 L656.0 951.1 L662.0 956.5 L669.0 961.1 L682.0 965.5 L691.0 966.5ZM821.7 963.0 L821.7 910.0 L822.5 905.0 L824.8 899.0 L827.4 895.0 L831.0 891.8 L838.0 888.9 L849.0 888.9 L856.0 890.7 L861.0 893.7 L875.4 866.0 L876.2 864.0 L874.0 862.5 L867.0 859.6 L859.0 857.8 L852.0 857.6 L845.0 858.7 L834.0 863.6 L827.5 869.0 L822.0 875.1 L821.7 861.0 L821.0 860.5 L786.2 861.0 L786.2 963.0ZM1073.3 966.0 L1089.0 963.4 L1099.0 959.2 L1106.8 954.0 L1113.0 948.2 L1119.0 940.0 L1094.0 927.0 L1086.7 933.0 L1081.0 936.3 L1069.0 938.2 L1062.0 937.3 L1054.0 933.5 L1049.4 929.0 L1046.7 923.0 L1046.8 917.0 L1120.0 916.8 L1121.0 916.0 L1121.2 912.0 L1120.4 901.0 L1117.2 889.0 L1111.4 878.0 L1106.0 871.9 L1098.0 865.8 L1090.0 861.8 L1079.0 858.7 L1066.0 857.5 L1054.0 858.7 L1041.0 862.9 L1033.0 867.5 L1025.3 874.0 L1019.9 880.0 L1014.7 888.0 L1010.6 899.0 L1009.1 912.0 L1009.7 921.0 L1011.6 929.0 L1017.7 941.0 L1025.3 950.0 L1033.0 956.5 L1041.0 961.2 L1054.0 965.4 L1064.0 966.4ZM1547.5 963.0 L1547.2 890.0 L1543.4 878.0 L1536.4 869.0 L1532.0 865.7 L1524.0 861.7 L1518.0 859.6 L1508.0 857.8 L1499.0 857.8 L1488.0 860.5 L1480.2 865.0 L1473.0 871.1 L1472.0 860.6 L1436.6 861.0 L1437.0 963.4 L1472.3 963.0 L1472.8 901.0 L1475.7 895.0 L1481.0 889.7 L1488.1 886.0 L1493.0 885.3 L1498.0 885.7 L1503.0 887.8 L1507.4 892.0 L1511.4 900.0 L1511.9 963.0ZM1631.6 1018.0 L1643.0 1016.3 L1652.0 1013.4 L1660.0 1009.3 L1667.0 1004.3 L1672.3 999.0 L1677.0 992.0 L1680.2 985.0 L1682.4 976.0 L1683.1 965.0 L1683.1 863.0 L1683.1 861.0 L1682.0 860.3 L1648.0 860.3 L1647.0 869.4 L1639.0 863.6 L1633.0 860.7 L1623.0 857.9 L1606.0 857.7 L1597.0 859.7 L1590.0 862.7 L1584.0 866.6 L1576.8 873.0 L1570.7 881.0 L1565.8 891.0 L1563.6 899.0 L1562.6 907.0 L1562.5 916.0 L1563.6 925.0 L1565.8 933.0 L1570.8 943.0 L1577.0 950.9 L1583.0 956.5 L1589.0 960.4 L1598.0 964.3 L1613.0 966.5 L1627.0 965.5 L1636.0 963.3 L1642.0 960.4 L1647.0 956.5 L1647.5 959.0 L1647.0 968.0 L1645.1 975.0 L1640.0 981.3 L1633.0 985.4 L1627.0 987.1 L1622.0 987.5 L1615.0 987.1 L1608.0 985.4 L1602.0 982.5 L1594.0 974.6 L1567.0 987.7 L1565.4 989.0 L1565.7 990.0 L1569.7 997.0 L1575.0 1003.3 L1581.0 1008.2 L1588.0 1012.1 L1597.0 1015.4 L1606.0 1017.3 L1621.0 1018.5ZM1411.5 963.0 L1411.5 861.0 L1376.0 860.7 L1375.8 963.0ZM1085.0 897.4 L1048.0 897.3 L1047.4 896.0 L1047.7 893.0 L1049.5 889.0 L1053.0 885.0 L1059.0 881.8 L1068.0 880.6 L1074.0 881.7 L1080.0 885.0 L1083.0 888.4 L1085.3 893.0 L1086.1 896.0ZM704.0 936.2 L696.0 935.4 L691.0 933.4 L686.0 929.6 L681.7 924.0 L679.8 919.0 L679.1 912.0 L680.7 903.0 L682.6 899.0 L686.0 894.6 L691.0 890.8 L696.0 888.7 L703.0 887.7 L710.0 888.7 L715.0 890.7 L720.0 894.5 L724.3 900.0 L726.3 905.0 L727.2 912.0 L726.3 919.0 L724.4 924.0 L720.6 929.0 L715.0 933.4 L710.0 935.4ZM1625.0 936.2 L1617.0 935.3 L1612.0 933.4 L1607.0 929.6 L1602.8 924.0 L1601.6 921.0 L1600.2 912.0 L1601.7 903.0 L1603.5 899.0 L1607.0 894.5 L1614.0 889.7 L1624.0 887.5 L1632.0 888.7 L1636.0 890.5 L1641.0 894.2 L1646.3 902.0 L1648.3 912.0 L1647.4 919.0 L1645.4 924.0 L1641.6 929.0 L1636.0 933.4 L1631.0 935.4Z" fill="none" stroke="#7dd3fc" stroke-width="3" stroke-linejoin="round" clip-path="url(#lb-cScan)"/>
+   <path id="lb-wFill" d="M1008.7 963.0 L955.6 910.0 L1003.8 861.0 L958.0 860.6 L923.0 895.5 L922.1 895.0 L922.0 791.8 L921.0 790.8 L887.0 790.8 L886.4 792.0 L886.4 963.0 L922.1 963.0 L922.0 924.0 L923.0 923.4 L963.0 963.3ZM1368.2 963.0 L1291.6 876.0 L1357.3 799.0 L1357.3 798.0 L1312.0 798.2 L1256.0 864.6 L1255.3 863.0 L1255.0 798.1 L1218.0 797.8 L1217.4 800.0 L1217.4 963.0 L1255.3 963.0 L1255.3 895.0 L1256.0 894.2 L1316.0 963.0ZM1400.4 838.0 L1404.9 836.0 L1408.7 833.0 L1413.2 827.0 L1415.3 819.0 L1414.4 812.0 L1411.4 806.0 L1404.9 800.0 L1399.0 797.5 L1389.0 797.6 L1384.0 799.6 L1381.0 801.8 L1375.6 808.0 L1373.6 813.0 L1373.6 823.0 L1377.8 831.0 L1384.0 836.4 L1389.0 838.4 L1394.0 838.9ZM1185.4 966.0 L1198.0 963.4 L1205.1 960.0 L1196.5 932.0 L1189.0 934.4 L1184.0 933.5 L1180.8 929.0 L1179.6 921.0 L1179.6 888.0 L1201.4 887.0 L1201.4 861.0 L1179.5 860.0 L1179.0 822.0 L1145.0 822.0 L1143.8 823.0 L1143.8 860.0 L1129.0 861.0 L1129.0 887.0 L1143.8 888.0 L1143.8 927.0 L1144.6 936.0 L1147.9 948.0 L1151.9 955.0 L1157.0 960.1 L1165.0 964.3 L1174.0 966.3ZM699.2 966.0 L708.0 964.1 L714.0 961.5 L719.0 958.4 L726.0 952.3 L726.6 953.0 L727.0 963.3 L761.9 963.0 L761.9 861.0 L727.0 860.5 L726.4 861.0 L726.0 869.9 L719.0 864.6 L711.0 860.6 L704.0 858.6 L692.0 857.5 L682.0 858.5 L672.0 861.6 L663.0 866.8 L656.0 873.1 L649.8 881.0 L644.7 891.0 L642.0 902.0 L641.3 912.0 L642.8 926.0 L644.7 933.0 L649.7 943.0 L656.0 951.1 L662.0 956.5 L669.0 961.1 L682.0 965.5 L691.0 966.5ZM821.7 963.0 L821.7 910.0 L822.5 905.0 L824.8 899.0 L827.4 895.0 L831.0 891.8 L838.0 888.9 L849.0 888.9 L856.0 890.7 L861.0 893.7 L875.4 866.0 L876.2 864.0 L874.0 862.5 L867.0 859.6 L859.0 857.8 L852.0 857.6 L845.0 858.7 L834.0 863.6 L827.5 869.0 L822.0 875.1 L821.7 861.0 L821.0 860.5 L786.2 861.0 L786.2 963.0ZM1073.3 966.0 L1089.0 963.4 L1099.0 959.2 L1106.8 954.0 L1113.0 948.2 L1119.0 940.0 L1094.0 927.0 L1086.7 933.0 L1081.0 936.3 L1069.0 938.2 L1062.0 937.3 L1054.0 933.5 L1049.4 929.0 L1046.7 923.0 L1046.8 917.0 L1120.0 916.8 L1121.0 916.0 L1121.2 912.0 L1120.4 901.0 L1117.2 889.0 L1111.4 878.0 L1106.0 871.9 L1098.0 865.8 L1090.0 861.8 L1079.0 858.7 L1066.0 857.5 L1054.0 858.7 L1041.0 862.9 L1033.0 867.5 L1025.3 874.0 L1019.9 880.0 L1014.7 888.0 L1010.6 899.0 L1009.1 912.0 L1009.7 921.0 L1011.6 929.0 L1017.7 941.0 L1025.3 950.0 L1033.0 956.5 L1041.0 961.2 L1054.0 965.4 L1064.0 966.4ZM1547.5 963.0 L1547.2 890.0 L1543.4 878.0 L1536.4 869.0 L1532.0 865.7 L1524.0 861.7 L1518.0 859.6 L1508.0 857.8 L1499.0 857.8 L1488.0 860.5 L1480.2 865.0 L1473.0 871.1 L1472.0 860.6 L1436.6 861.0 L1437.0 963.4 L1472.3 963.0 L1472.8 901.0 L1475.7 895.0 L1481.0 889.7 L1488.1 886.0 L1493.0 885.3 L1498.0 885.7 L1503.0 887.8 L1507.4 892.0 L1511.4 900.0 L1511.9 963.0ZM1631.6 1018.0 L1643.0 1016.3 L1652.0 1013.4 L1660.0 1009.3 L1667.0 1004.3 L1672.3 999.0 L1677.0 992.0 L1680.2 985.0 L1682.4 976.0 L1683.1 965.0 L1683.1 863.0 L1683.1 861.0 L1682.0 860.3 L1648.0 860.3 L1647.0 869.4 L1639.0 863.6 L1633.0 860.7 L1623.0 857.9 L1606.0 857.7 L1597.0 859.7 L1590.0 862.7 L1584.0 866.6 L1576.8 873.0 L1570.7 881.0 L1565.8 891.0 L1563.6 899.0 L1562.6 907.0 L1562.5 916.0 L1563.6 925.0 L1565.8 933.0 L1570.8 943.0 L1577.0 950.9 L1583.0 956.5 L1589.0 960.4 L1598.0 964.3 L1613.0 966.5 L1627.0 965.5 L1636.0 963.3 L1642.0 960.4 L1647.0 956.5 L1647.5 959.0 L1647.0 968.0 L1645.1 975.0 L1640.0 981.3 L1633.0 985.4 L1627.0 987.1 L1622.0 987.5 L1615.0 987.1 L1608.0 985.4 L1602.0 982.5 L1594.0 974.6 L1567.0 987.7 L1565.4 989.0 L1565.7 990.0 L1569.7 997.0 L1575.0 1003.3 L1581.0 1008.2 L1588.0 1012.1 L1597.0 1015.4 L1606.0 1017.3 L1621.0 1018.5ZM1411.5 963.0 L1411.5 861.0 L1376.0 860.7 L1375.8 963.0ZM1085.0 897.4 L1048.0 897.3 L1047.4 896.0 L1047.7 893.0 L1049.5 889.0 L1053.0 885.0 L1059.0 881.8 L1068.0 880.6 L1074.0 881.7 L1080.0 885.0 L1083.0 888.4 L1085.3 893.0 L1086.1 896.0ZM704.0 936.2 L696.0 935.4 L691.0 933.4 L686.0 929.6 L681.7 924.0 L679.8 919.0 L679.1 912.0 L680.7 903.0 L682.6 899.0 L686.0 894.6 L691.0 890.8 L696.0 888.7 L703.0 887.7 L710.0 888.7 L715.0 890.7 L720.0 894.5 L724.3 900.0 L726.3 905.0 L727.2 912.0 L726.3 919.0 L724.4 924.0 L720.6 929.0 L715.0 933.4 L710.0 935.4ZM1625.0 936.2 L1617.0 935.3 L1612.0 933.4 L1607.0 929.6 L1602.8 924.0 L1601.6 921.0 L1600.2 912.0 L1601.7 903.0 L1603.5 899.0 L1607.0 894.5 L1614.0 889.7 L1624.0 887.5 L1632.0 888.7 L1636.0 890.5 L1641.0 894.2 L1646.3 902.0 L1648.3 912.0 L1647.4 919.0 L1645.4 924.0 L1641.6 929.0 L1636.0 933.4 L1631.0 935.4Z" fill="#3c3b39" fill-rule="evenodd" clip-path="url(#lb-cPourW)"/>
+  </g>
+  <line id="lb-scanLine" x1="620" y1="750" x2="620" y2="1040" stroke="#fde047" stroke-width="4" opacity="0"/>
+
+  <path id="lb-tagline" d="M696.1 1080.0 L701.0 1077.0 L702.0 1079.5 L710.4 1079.0 L710.0 1035.6 L701.4 1036.0 L701.0 1055.5 L698.0 1053.8 L693.0 1052.7 L688.0 1053.7 L683.5 1057.0 L680.6 1062.0 L679.9 1067.0 L680.5 1071.0 L683.0 1075.7 L686.0 1078.5 L690.0 1080.2ZM851.1 1080.0 L856.0 1077.3 L859.3 1073.0 L860.5 1066.0 L859.1 1060.0 L857.0 1057.0 L852.0 1053.6 L847.0 1052.8 L843.0 1053.6 L840.0 1055.5 L839.3 1055.0 L839.2 1036.0 L831.0 1035.5 L830.3 1036.0 L830.3 1079.0 L838.0 1079.5 L840.0 1077.4 L845.0 1080.2ZM873.7 1079.0 L873.6 1036.0 L865.0 1035.7 L864.7 1079.0ZM1415.7 1079.0 L1415.6 1062.0 L1414.3 1057.0 L1412.0 1054.7 L1405.0 1052.5 L1401.0 1053.3 L1397.0 1055.4 L1396.7 1036.0 L1388.0 1035.8 L1387.7 1079.0 L1396.7 1079.0 L1396.9 1064.0 L1399.0 1060.7 L1402.0 1059.5 L1405.0 1060.6 L1406.5 1063.0 L1406.7 1079.0ZM1466.2 1080.0 L1471.0 1077.0 L1472.0 1079.5 L1480.4 1079.0 L1480.0 1035.6 L1471.5 1036.0 L1471.0 1055.6 L1468.0 1053.7 L1463.0 1052.7 L1458.0 1053.7 L1453.5 1057.0 L1450.7 1062.0 L1450.6 1071.0 L1453.4 1076.0 L1456.0 1078.5 L1460.0 1080.2ZM1698.4 1079.0 L1698.3 1062.0 L1697.4 1058.0 L1694.0 1054.5 L1689.0 1052.7 L1685.0 1052.8 L1680.0 1055.6 L1679.4 1036.0 L1671.0 1035.5 L1670.4 1037.0 L1670.4 1079.0 L1679.4 1079.0 L1679.7 1063.0 L1683.0 1059.8 L1685.0 1059.6 L1688.0 1061.2 L1689.3 1064.0 L1689.4 1079.0ZM933.0 1079.0 L933.6 1078.0 L933.6 1064.0 L946.0 1062.3 L951.4 1058.0 L953.3 1054.0 L953.4 1046.0 L952.0 1043.0 L949.0 1039.7 L945.0 1037.6 L939.0 1036.7 L926.0 1036.8 L924.7 1037.0 L924.2 1038.0 L924.3 1078.0 L925.0 1079.0ZM1522.3 1080.0 L1530.0 1077.1 L1535.3 1072.0 L1538.1 1065.0 L1538.1 1057.0 L1537.0 1056.2 L1519.0 1056.5 L1518.7 1063.0 L1528.0 1063.6 L1527.5 1067.0 L1524.0 1070.3 L1520.0 1071.4 L1515.0 1070.4 L1512.3 1068.0 L1509.7 1064.0 L1508.7 1058.0 L1509.6 1053.0 L1511.9 1049.0 L1516.0 1045.9 L1520.0 1045.4 L1523.0 1045.8 L1529.0 1050.4 L1534.6 1044.0 L1530.7 1040.0 L1526.0 1037.6 L1517.0 1036.6 L1512.0 1037.7 L1508.0 1039.6 L1502.7 1045.0 L1499.6 1051.0 L1498.6 1061.0 L1500.9 1069.0 L1507.0 1076.2 L1513.0 1079.5 L1519.0 1080.4ZM631.3 1080.0 L637.8 1077.0 L640.5 1074.0 L642.2 1070.0 L642.6 1038.0 L633.3 1038.0 L633.3 1061.0 L632.5 1067.0 L630.0 1070.3 L626.0 1070.9 L622.5 1070.0 L620.0 1066.0 L619.6 1038.0 L611.0 1037.5 L610.2 1038.0 L610.2 1064.0 L610.7 1070.0 L611.7 1073.0 L614.0 1076.2 L619.0 1079.3 L625.0 1080.4ZM787.7 1047.0 L790.2 1043.0 L789.5 1040.0 L787.0 1037.5 L783.0 1037.4 L780.8 1039.0 L779.8 1041.0 L779.8 1044.0 L783.0 1047.6 L785.0 1047.9ZM1208.4 1080.0 L1213.0 1078.4 L1216.0 1076.0 L1219.2 1070.0 L1219.7 1038.0 L1210.3 1038.0 L1209.8 1066.0 L1209.2 1068.0 L1207.0 1070.4 L1203.0 1070.9 L1199.0 1069.5 L1197.1 1066.0 L1196.6 1038.0 L1188.0 1037.5 L1187.3 1038.0 L1187.2 1064.0 L1187.5 1069.0 L1188.8 1073.0 L1191.0 1076.1 L1196.0 1079.3 L1202.0 1080.4ZM1356.9 1080.0 L1359.4 1079.0 L1359.4 1077.0 L1358.0 1072.5 L1355.0 1072.2 L1353.9 1071.0 L1353.5 1061.0 L1358.8 1060.0 L1358.8 1054.0 L1353.5 1053.0 L1353.0 1043.5 L1345.0 1043.5 L1344.5 1053.0 L1340.7 1054.0 L1340.7 1060.0 L1344.5 1061.0 L1344.9 1074.0 L1346.8 1078.0 L1349.0 1079.5 L1353.0 1080.5ZM1664.4 1080.0 L1666.8 1079.0 L1667.2 1078.0 L1665.2 1072.0 L1663.0 1072.4 L1661.4 1071.0 L1660.8 1061.0 L1666.3 1060.0 L1666.4 1054.0 L1660.8 1053.0 L1660.8 1044.0 L1660.0 1043.5 L1651.8 1044.0 L1651.8 1053.0 L1651.0 1053.5 L1638.0 1053.7 L1632.0 1066.7 L1625.0 1053.5 L1619.1 1054.0 L1613.0 1066.9 L1606.9 1054.0 L1596.6 1054.0 L1608.9 1077.0 L1611.0 1079.5 L1616.6 1079.0 L1622.0 1066.9 L1623.3 1068.0 L1628.2 1079.0 L1634.0 1079.5 L1648.0 1054.7 L1648.3 1060.0 L1651.8 1061.0 L1651.9 1071.0 L1653.5 1077.0 L1658.0 1080.2ZM940.0 1055.3 L935.0 1055.7 L933.6 1055.0 L934.0 1044.6 L939.0 1044.7 L941.7 1046.0 L943.3 1048.0 L943.0 1052.9ZM676.3 1079.0 L676.2 1062.0 L675.3 1058.0 L673.8 1056.0 L670.0 1053.6 L665.0 1052.5 L661.0 1053.4 L658.0 1055.5 L657.0 1053.6 L656.0 1053.4 L649.0 1053.3 L648.4 1054.0 L648.4 1079.0 L657.3 1079.0 L657.6 1063.0 L661.0 1059.8 L663.0 1059.6 L665.7 1061.0 L667.2 1064.0 L667.3 1079.0ZM732.3 1080.0 L739.0 1077.4 L741.9 1074.0 L736.0 1070.5 L733.0 1072.5 L728.0 1073.1 L724.9 1071.0 L723.9 1068.0 L742.0 1067.5 L742.6 1067.0 L742.2 1062.0 L740.3 1058.0 L737.0 1054.9 L732.0 1052.9 L726.0 1052.9 L721.0 1054.9 L716.8 1059.0 L714.7 1064.0 L714.9 1070.0 L716.7 1074.0 L721.0 1078.2 L726.0 1080.3ZM774.6 1079.0 L774.5 1060.0 L772.0 1055.6 L769.0 1053.7 L764.0 1052.5 L759.0 1053.7 L756.0 1055.4 L755.0 1053.3 L747.0 1053.6 L747.0 1079.3 L755.7 1079.0 L755.8 1064.0 L758.0 1060.7 L761.0 1059.5 L764.0 1060.7 L765.5 1063.0 L765.7 1079.0ZM810.0 1080.0 L815.0 1077.3 L816.0 1079.7 L823.0 1079.7 L824.2 1079.0 L824.0 1053.8 L816.0 1053.5 L815.0 1055.3 L814.0 1055.3 L811.0 1053.5 L805.0 1052.9 L800.0 1054.6 L795.7 1059.0 L793.7 1066.0 L795.6 1074.0 L801.0 1079.2 L806.0 1080.5ZM895.8 1080.0 L901.0 1078.3 L905.4 1074.0 L899.0 1070.5 L896.0 1072.6 L891.3 1073.0 L888.4 1071.0 L887.4 1068.0 L906.0 1067.2 L905.3 1061.0 L902.0 1056.1 L898.0 1053.6 L892.0 1052.6 L887.0 1053.6 L882.0 1057.0 L879.6 1060.0 L878.1 1066.0 L878.6 1071.0 L881.7 1076.0 L886.0 1079.1 L891.0 1080.4ZM965.6 1079.0 L965.6 1066.0 L966.5 1063.0 L970.0 1060.6 L975.0 1061.5 L976.0 1061.0 L978.9 1055.0 L978.9 1054.0 L978.0 1053.5 L972.0 1052.7 L969.0 1053.8 L966.0 1056.5 L965.0 1053.3 L956.6 1054.0 L956.6 1079.0ZM997.6 1080.0 L1004.0 1077.5 L1007.2 1074.0 L1001.0 1070.4 L998.0 1072.6 L993.0 1073.0 L990.0 1070.8 L989.2 1068.0 L1007.0 1067.5 L1007.8 1067.0 L1007.4 1062.0 L1005.5 1058.0 L1002.0 1054.7 L997.0 1052.9 L991.0 1053.0 L985.0 1055.8 L982.0 1059.2 L979.8 1065.0 L980.0 1069.0 L981.9 1074.0 L986.0 1078.0 L991.0 1080.2ZM1024.2 1080.0 L1030.0 1077.5 L1031.6 1075.0 L1032.4 1071.0 L1031.5 1068.0 L1030.0 1066.0 L1027.0 1063.9 L1022.0 1062.2 L1020.6 1061.0 L1020.6 1060.0 L1023.0 1058.8 L1029.0 1060.3 L1031.6 1055.0 L1027.0 1052.9 L1022.0 1052.6 L1015.0 1054.7 L1013.0 1057.0 L1011.8 1061.0 L1013.0 1064.8 L1017.0 1068.2 L1022.0 1070.5 L1022.4 1073.0 L1018.0 1073.3 L1014.0 1071.0 L1010.3 1077.0 L1014.0 1079.3 L1018.0 1080.3ZM1052.9 1080.0 L1058.0 1078.3 L1062.5 1074.0 L1056.0 1070.5 L1053.0 1072.6 L1049.0 1073.2 L1046.0 1071.7 L1044.4 1068.0 L1063.0 1067.2 L1062.3 1061.0 L1059.0 1056.1 L1055.0 1053.6 L1049.0 1052.6 L1044.0 1053.6 L1039.0 1056.9 L1036.6 1060.0 L1035.1 1066.0 L1035.6 1071.0 L1038.8 1076.0 L1043.0 1079.1 L1048.0 1080.4ZM1095.3 1079.0 L1095.2 1062.0 L1094.3 1058.0 L1091.7 1055.0 L1087.0 1052.9 L1084.0 1052.5 L1080.0 1053.4 L1077.0 1055.5 L1076.0 1053.6 L1075.0 1053.3 L1068.0 1053.3 L1067.4 1054.0 L1067.3 1079.0 L1076.3 1079.0 L1076.6 1063.0 L1080.0 1059.8 L1082.0 1059.6 L1084.7 1061.0 L1086.2 1064.0 L1086.3 1079.0ZM1116.9 1080.0 L1121.7 1078.0 L1119.5 1073.0 L1119.0 1072.3 L1115.0 1073.1 L1112.0 1072.4 L1108.8 1069.0 L1108.6 1065.0 L1110.0 1062.3 L1112.0 1060.6 L1115.0 1059.9 L1119.0 1060.7 L1121.7 1055.0 L1116.0 1052.8 L1110.0 1052.8 L1106.0 1054.5 L1100.6 1060.0 L1098.9 1066.0 L1099.6 1071.0 L1102.8 1076.0 L1106.0 1078.5 L1111.0 1080.3ZM1141.6 1080.0 L1148.0 1077.5 L1151.3 1074.0 L1145.0 1070.5 L1142.0 1072.6 L1137.0 1073.0 L1134.0 1070.7 L1133.2 1068.0 L1151.0 1067.5 L1151.9 1067.0 L1151.4 1062.0 L1150.3 1059.0 L1146.0 1054.7 L1141.0 1052.9 L1135.0 1053.0 L1129.0 1055.9 L1125.5 1060.0 L1123.7 1066.0 L1124.5 1071.0 L1127.6 1076.0 L1132.0 1079.2 L1137.0 1080.4ZM1253.4 1079.0 L1253.3 1062.0 L1252.4 1058.0 L1250.9 1056.0 L1247.0 1053.5 L1243.0 1052.6 L1238.0 1053.5 L1235.0 1055.5 L1234.0 1053.5 L1226.0 1053.3 L1225.4 1054.0 L1225.4 1079.0 L1234.4 1079.0 L1234.6 1063.0 L1238.0 1059.8 L1240.0 1059.6 L1242.8 1061.0 L1244.3 1064.0 L1244.4 1079.0ZM1303.2 1079.0 L1303.2 1062.0 L1302.4 1058.0 L1300.0 1054.7 L1296.0 1052.9 L1292.0 1052.6 L1284.0 1056.7 L1281.0 1053.9 L1277.0 1052.6 L1273.0 1053.0 L1268.0 1055.4 L1267.0 1053.3 L1260.0 1053.3 L1258.8 1054.0 L1259.0 1079.2 L1267.7 1079.0 L1267.7 1064.0 L1268.9 1061.0 L1272.0 1059.7 L1275.0 1060.8 L1276.3 1063.0 L1277.0 1079.5 L1285.5 1079.0 L1285.6 1063.0 L1287.0 1060.6 L1290.0 1059.7 L1292.8 1061.0 L1294.2 1064.0 L1294.3 1079.0ZM1323.1 1080.0 L1328.0 1077.2 L1329.0 1079.6 L1336.0 1079.7 L1337.3 1079.0 L1337.0 1053.7 L1329.0 1053.5 L1328.0 1055.5 L1325.0 1053.8 L1320.0 1052.7 L1316.0 1053.4 L1313.0 1054.7 L1308.4 1060.0 L1306.9 1067.0 L1308.7 1074.0 L1314.0 1079.2 L1318.0 1080.4ZM1379.2 1080.0 L1384.0 1078.0 L1382.3 1074.0 L1381.0 1072.1 L1377.0 1073.0 L1374.0 1072.3 L1371.6 1070.0 L1370.6 1066.0 L1371.6 1063.0 L1374.0 1060.6 L1377.0 1059.9 L1381.0 1060.9 L1384.0 1055.0 L1379.0 1052.9 L1372.0 1052.9 L1368.0 1054.6 L1362.8 1060.0 L1361.6 1063.0 L1361.5 1070.0 L1363.5 1074.0 L1368.0 1078.4 L1373.0 1080.3ZM1437.4 1080.0 L1444.0 1077.4 L1446.8 1074.0 L1441.0 1070.5 L1438.0 1072.5 L1433.0 1073.1 L1429.8 1071.0 L1428.8 1068.0 L1447.0 1067.5 L1447.6 1067.0 L1447.2 1062.0 L1445.3 1058.0 L1442.0 1054.9 L1437.0 1052.9 L1431.0 1052.9 L1426.0 1054.9 L1421.8 1059.0 L1419.7 1064.0 L1419.9 1070.0 L1421.7 1074.0 L1426.0 1078.3 L1431.0 1080.3ZM1551.3 1079.0 L1551.6 1064.0 L1555.0 1060.7 L1559.0 1060.6 L1561.0 1061.5 L1564.5 1055.0 L1564.0 1053.6 L1561.0 1052.6 L1557.0 1052.8 L1552.0 1056.3 L1551.0 1053.6 L1543.0 1053.3 L1542.3 1054.0 L1542.4 1079.0ZM1585.2 1080.0 L1590.0 1078.1 L1594.4 1074.0 L1596.5 1067.0 L1595.2 1061.0 L1592.0 1056.7 L1587.0 1053.8 L1581.0 1052.7 L1573.0 1054.5 L1567.7 1059.0 L1565.8 1063.0 L1565.6 1069.0 L1566.9 1073.0 L1570.3 1077.0 L1574.0 1079.2 L1580.0 1080.5ZM789.3 1079.0 L789.3 1054.0 L781.0 1053.3 L780.3 1054.0 L780.4 1079.0ZM733.0 1062.6 L724.3 1062.0 L727.0 1058.8 L730.0 1058.6 L733.5 1061.0ZM897.0 1062.3 L887.6 1062.0 L889.0 1059.6 L893.0 1058.6 L896.0 1059.8ZM998.0 1062.6 L989.5 1062.0 L991.0 1059.5 L994.0 1058.5 L996.0 1058.7 L998.0 1060.2 L998.9 1062.0ZM1054.0 1062.3 L1044.6 1062.0 L1046.0 1059.6 L1050.0 1058.5 L1053.0 1059.8ZM1143.0 1062.0 L1134.0 1062.6 L1133.5 1062.0 L1135.0 1059.5 L1138.0 1058.5 L1141.0 1059.3ZM1438.0 1062.6 L1429.3 1062.0 L1432.0 1058.7 L1435.0 1058.6 L1438.4 1061.0ZM698.0 1072.3 L693.0 1072.4 L689.7 1069.0 L690.0 1064.0 L693.2 1061.0 L697.7 1061.0 L701.0 1064.2 L701.1 1069.0ZM812.0 1072.2 L807.0 1072.4 L803.6 1069.0 L803.7 1064.0 L807.0 1060.9 L811.0 1060.7 L814.7 1064.0 L815.2 1068.0 L814.4 1070.0ZM847.0 1072.5 L843.0 1072.5 L841.0 1071.4 L839.4 1069.0 L839.5 1064.0 L843.0 1060.8 L847.0 1060.8 L850.5 1064.0 L851.0 1067.0 L850.2 1070.0ZM1325.0 1072.3 L1320.0 1072.4 L1316.7 1069.0 L1317.0 1064.0 L1320.1 1061.0 L1324.7 1061.0 L1327.0 1062.6 L1328.3 1065.0 L1328.1 1069.0ZM1468.0 1072.4 L1463.0 1072.3 L1459.9 1069.0 L1459.6 1066.0 L1460.7 1063.0 L1464.0 1060.7 L1469.0 1061.6 L1471.4 1065.0 L1471.3 1069.0ZM1583.0 1072.4 L1578.0 1072.1 L1575.4 1069.0 L1575.5 1064.0 L1579.0 1060.8 L1583.0 1060.8 L1586.4 1064.0 L1586.5 1069.0 L1585.0 1071.3ZM1164.2 1080.0 L1167.3 1077.0 L1167.1 1072.0 L1164.0 1069.3 L1162.0 1068.8 L1159.0 1069.6 L1156.8 1072.0 L1156.6 1077.0 L1160.0 1080.2ZM1711.9 1080.0 L1712.5 1079.0 L1712.5 1070.0 L1710.0 1068.8 L1707.0 1069.5 L1704.5 1072.0 L1703.9 1075.0 L1704.5 1077.0 L1708.0 1080.3Z" fill="#000" fill-rule="evenodd" clip-path="url(#lb-cTag)"/>
+
+  <g id="lb-crane" opacity="0" fill="none" stroke="#3c3b39" stroke-width="3" stroke-linejoin="round"></g>
+  <line id="lb-cable" x1="1730" y1="548" x2="1730" y2="700" stroke="#3c3b39" stroke-width="3" opacity="0"/>
+  <circle id="lb-ripple" cx="1730" cy="943.5" r="22" fill="none" stroke="#ff3131" stroke-width="5" opacity="0"/>
+  <ellipse id="lb-dot" cx="1730" cy="943.5" rx="22.5" ry="22.5" fill="#ff3131" opacity="0"/>
+ </svg>
+ <div id="lb-tag">01 / Blueprint</div></div></div>
+  <h1 class="text-[2.1rem] sm:text-6xl font-extrabold tracking-tight leading-[1.1] text-slate-900">Undeniable Presence.<br><span class="text-sky-600">Unmatched Growth.</span></h1>
+  <p class="mt-5 text-base sm:text-xl text-slate-700 leading-relaxed max-w-2xl mx-auto">We run brand, media, tech, data and PR as one synced crew, so your traffic turns into revenue.</p>
+  <div class="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4">
+   <a href="#onboard" class="bg-slate-900 text-white font-bold min-h-[52px] px-8 rounded-2xl shadow-xl flex items-center justify-center">Launch your campaign</a>
+   <a href="#giveaway" class="bg-white/90 text-slate-900 font-bold min-h-[52px] px-8 rounded-2xl border border-sky-200 flex items-center justify-center">Get the free toolkit</a>
+  </div>
+  <p class="mt-4"><a href="https://wa.me/254794723064?text=Hello%20Marketking,%20I%27d%20like%20to%20book%20a%20call.%20What%20times%20are%20available%3F" target="_blank" rel="noopener" class="inline-flex items-center min-h-[44px] font-bold text-slate-800 underline underline-offset-4">📅 Book a call</a></p>
+  <div id="heroVideo" class="mt-8 max-w-4xl mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border-2 sm:border-4 border-white bg-slate-900 aspect-video">
+   <video id="introVid" class="w-full h-full object-cover" controls muted loop autoplay playsinline preload="auto" poster="video-poster.jpg" aria-label="Marketking introduction video">
+    <source src="intro.mp4" type="video/mp4" onerror="document.getElementById('heroVideo').style.display='none'">
+    Your browser does not support the video tag.
+   </video>
+  </div>
+  <div id="heroSlider" class="relative mt-10 max-w-4xl mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl border-2 sm:border-4 border-white bg-slate-900" role="region" aria-roledescription="carousel" aria-label="Marketking highlights">
+   <div id="slides" class="flex transition-transform duration-700 ease-out" style="touch-action:pan-y">
+  <figure class="relative shrink-0 w-full aspect-[4/3] sm:aspect-[2/1] bg-gradient-to-br from-slate-900 via-slate-800 to-slate-700" role="group" aria-roledescription="slide" aria-label="1 of 4">
+   <img src="slide-1.jpg" alt="" class="absolute inset-0 w-full h-full object-cover" loading="eager" draggable="false" onerror="this.remove()">
+   <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent"></div>
+   <figcaption class="absolute bottom-0 left-0 right-0 p-5 pb-12 sm:p-10 sm:pb-12 text-left text-white"><span class="text-xs font-bold uppercase tracking-widest text-sky-300">Creative</span><h3 class="text-xl sm:text-3xl font-extrabold mt-1">Brand Strategy &amp; Identity</h3><p class="text-sm sm:text-base text-slate-200 mt-1 max-w-xl">Voice, positioning and visual identity that make your brand impossible to ignore.</p></figcaption>
+  </figure>
+  <figure class="relative shrink-0 w-full aspect-[4/3] sm:aspect-[2/1] bg-gradient-to-br from-slate-900 via-slate-800 to-slate-700" role="group" aria-roledescription="slide" aria-label="2 of 4">
+   <img src="slide-2.jpg" alt="" class="absolute inset-0 w-full h-full object-cover" loading="lazy" draggable="false" onerror="this.remove()">
+   <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent"></div>
+   <figcaption class="absolute bottom-0 left-0 right-0 p-5 pb-12 sm:p-10 sm:pb-12 text-left text-white"><span class="text-xs font-bold uppercase tracking-widest text-sky-300">Media</span><h3 class="text-xl sm:text-3xl font-extrabold mt-1">Media Planning &amp; Buying</h3><p class="text-sm sm:text-base text-slate-200 mt-1 max-w-xl">Digital, TV, radio and outdoor, tracked to real revenue.</p></figcaption>
+  </figure>
+  <figure class="relative shrink-0 w-full aspect-[4/3] sm:aspect-[2/1] bg-gradient-to-br from-slate-900 via-slate-800 to-slate-700" role="group" aria-roledescription="slide" aria-label="3 of 4">
+   <img src="slide-3.jpg" alt="" class="absolute inset-0 w-full h-full object-cover" loading="lazy" draggable="false" onerror="this.remove()">
+   <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent"></div>
+   <figcaption class="absolute bottom-0 left-0 right-0 p-5 pb-12 sm:p-10 sm:pb-12 text-left text-white"><span class="text-xs font-bold uppercase tracking-widest text-sky-300">Digital</span><h3 class="text-xl sm:text-3xl font-extrabold mt-1">Web, App &amp; PWA Engineering</h3><p class="text-sm sm:text-base text-slate-200 mt-1 max-w-xl">Fast, mobile-first websites and apps built to convert.</p></figcaption>
+  </figure>
+  <figure class="relative shrink-0 w-full aspect-[4/3] sm:aspect-[2/1] bg-gradient-to-br from-slate-900 via-slate-800 to-slate-700" role="group" aria-roledescription="slide" aria-label="4 of 4">
+   <img src="slide-4.jfif" alt="" class="absolute inset-0 w-full h-full object-cover" loading="lazy" draggable="false" onerror="this.remove()">
+   <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent"></div>
+   <figcaption class="absolute bottom-0 left-0 right-0 p-5 pb-12 sm:p-10 sm:pb-12 text-left text-white"><span class="text-xs font-bold uppercase tracking-widest text-sky-300">Flagship</span><h3 class="text-xl sm:text-3xl font-extrabold mt-1">Stacks: AR Gaming &amp; Token Marketplace</h3><p class="text-sm sm:text-base text-slate-200 mt-1 max-w-xl">Our own location-based AR platform, built and run in Nairobi.</p></figcaption>
+  </figure>
+   </div>
+   <button type="button" id="slPrev" class="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/25 border border-white/60 text-white text-xl backdrop-blur-md hidden sm:flex items-center justify-center" aria-label="Previous slide">‹</button>
+   <button type="button" id="slNext" class="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white/25 border border-white/60 text-white text-xl backdrop-blur-md hidden sm:flex items-center justify-center" aria-label="Next slide">›</button>
+   <div id="slDots" class="absolute bottom-1 sm:bottom-2 left-0 right-0 flex justify-center"></div>
+   <button type="button" id="slPause" class="absolute right-2 bottom-1 sm:bottom-2 w-11 h-11 rounded-full bg-black/30 border border-white/50 text-white text-sm backdrop-blur-md flex items-center justify-center" aria-label="Pause slideshow">❚❚</button>
+  </div>
+ </div>
+</section>
+<div class="mk-trust" aria-label="What we do"><div><span>Brand Strategy</span><span>Web &amp; PWA</span><span>Social Media</span><span>Data &amp; AI</span><span>PR &amp; Media</span><span>Events</span><span>Video Production</span><span>WhatsApp Marketing</span><span>M-Pesa Ready</span><span>Brand Strategy</span><span>Web &amp; PWA</span><span>Social Media</span><span>Data &amp; AI</span><span>PR &amp; Media</span><span>Events</span><span>Video Production</span><span>WhatsApp Marketing</span><span>M-Pesa Ready</span></div></div>
+
+
+<section class="py-8 sm:py-10 bg-white border-b border-sky-100">
+ <div class="max-w-7xl mx-auto px-4 text-center">
+  <p class="text-xs font-bold uppercase tracking-widest text-slate-500 mb-3">Our flagship project</p>
+  <a href="#stacks" class="inline-block font-extrabold text-lg sm:text-2xl text-slate-800 py-2">⚡ STACKS.CO.KE</a>
+ </div>
+</section>
+
+<section class="py-10 sm:py-14 bg-white border-b border-sky-100">
+ <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 text-center">
+  <div class="card !p-5"><p class="text-4xl sm:text-5xl font-black text-slate-900" data-count="6">6</p><p class="text-xs sm:text-sm text-slate-600 mt-2">Service disciplines under one roof</p></div>
+  <div class="card !p-5"><p class="text-4xl sm:text-5xl font-black text-slate-900" data-count="72" data-suffix="h">72h</p><p class="text-xs sm:text-sm text-slate-600 mt-2">Hours or less to initialise a landing page</p></div>
+  <div class="card !p-5"><p class="text-4xl sm:text-5xl font-black text-slate-900" data-count="15" data-suffix=" min">15 min</p><p class="text-xs sm:text-sm text-slate-600 mt-2">Minute lead-response protocol</p></div>
+  <div class="card !p-5"><p class="text-4xl sm:text-5xl font-black text-slate-900" data-count="1">1</p><p class="text-xs sm:text-sm text-slate-600 mt-2">Point of contact for your whole project</p></div>
+ </div>
+</section>
+
+<section id="partners" class="py-10 bg-white border-b border-sky-100"><div class="text-center mb-6"><span class="badge">Trusted partners</span></div><div class="mk-logos"><div id="mkLogos" class="mk-logos-track"></div></div></section>
+<section id="approach" class="sec bg-white">
+ <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="text-center max-w-2xl mx-auto mb-10">
+   <span class="badge">Why Marketking</span>
+   <h2 class="h2">Where Marketking leads the market</h2>
+   <p class="text-slate-600 mt-2 text-sm sm:text-base">Most agencies sell one channel. We built the whole engine in-house, so strategy, media, technology and data move together.</p>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+   <div class="card"><div class="w-12 h-12 bg-slate-900 text-white rounded-2xl flex items-center justify-center text-xl mb-4" aria-hidden="true">🧩</div><h3 class="font-bold text-lg mb-2 text-slate-900">Truly 360°, under one roof</h3><p class="text-slate-600 text-sm leading-relaxed">Brand, media, web and app engineering, data and AI, PR and events from one team and one brief, not six vendors.</p></div>
+   <div class="card"><div class="w-12 h-12 bg-slate-900 text-white rounded-2xl flex items-center justify-center text-xl mb-4" aria-hidden="true">🔒</div><h3 class="font-bold text-lg mb-2 text-slate-900">Built for the cookie-free future</h3><p class="text-slate-600 text-sm leading-relaxed">Identity resolution links customer profiles across touchpoints without third-party cookies, so your targeting survives privacy changes.</p></div>
+   <div class="card"><div class="w-12 h-12 bg-slate-900 text-white rounded-2xl flex items-center justify-center text-xl mb-4" aria-hidden="true">🧠</div><h3 class="font-bold text-lg mb-2 text-slate-900">Predictive AI, not guesswork</h3><p class="text-slate-600 text-sm leading-relaxed">Predictive models spot trends and tailor ads to each audience, then analytics tie the spend back to revenue.</p></div>
+   <div class="card"><div class="w-12 h-12 bg-slate-900 text-white rounded-2xl flex items-center justify-center text-xl mb-4" aria-hidden="true">📱</div><h3 class="font-bold text-lg mb-2 text-slate-900">Mobile-first by engineering</h3><p class="text-slate-600 text-sm leading-relaxed">Fast Progressive Web Apps and mobile-first sites built for how customers browse and pay, including M-Pesa integration.</p></div>
+   <div class="card"><div class="w-12 h-12 bg-slate-900 text-white rounded-2xl flex items-center justify-center text-xl mb-4" aria-hidden="true">🛠️</div><h3 class="font-bold text-lg mb-2 text-slate-900">We build products, not just campaigns</h3><p class="text-slate-600 text-sm leading-relaxed">Stacks, our own location-based AR and token marketplace, was designed and engineered in-house. We know growth because we run it.</p></div>
+   <div class="card"><div class="w-12 h-12 bg-slate-900 text-white rounded-2xl flex items-center justify-center text-xl mb-4" aria-hidden="true">🏥</div><h3 class="font-bold text-lg mb-2 text-slate-900">Healthcare marketing, regulation-ready</h3><p class="text-slate-600 text-sm leading-relaxed">Campaigns for healthcare brands that meet advertising regulations, so growth never puts compliance at risk.</p></div>
+  </div>
+  <div class="mt-10 sm:mt-14 max-w-3xl mx-auto rounded-3xl overflow-hidden border border-slate-200 bg-white shadow-lg">
+   <div class="grid grid-cols-2 bg-slate-900 text-white text-xs sm:text-sm font-bold"><p class="p-3 sm:p-4">Typical multi-vendor setup</p><p class="p-3 sm:p-4 border-l border-slate-700">Marketking</p></div>
+    <div class="grid grid-cols-2 border-t border-slate-200 text-xs sm:text-sm"><p class="p-3 sm:p-4 text-slate-500">Separate teams and freelancers</p><p class="p-3 sm:p-4 font-semibold text-slate-900 bg-sky-50/60 border-l border-slate-200">One dedicated lead for everything</p></div>
+    <div class="grid grid-cols-2 border-t border-slate-200 text-xs sm:text-sm"><p class="p-3 sm:p-4 text-slate-500">Channels planned in silos</p><p class="p-3 sm:p-4 font-semibold text-slate-900 bg-sky-50/60 border-l border-slate-200">One brief shared by creative, media, tech and PR</p></div>
+    <div class="grid grid-cols-2 border-t border-slate-200 text-xs sm:text-sm"><p class="p-3 sm:p-4 text-slate-500">Reports on clicks and reach</p><p class="p-3 sm:p-4 font-semibold text-slate-900 bg-sky-50/60 border-l border-slate-200">Spend tied to revenue with audience analytics</p></div>
+    <div class="grid grid-cols-2 border-t border-slate-200 text-xs sm:text-sm"><p class="p-3 sm:p-4 text-slate-500">Web development outsourced</p><p class="p-3 sm:p-4 font-semibold text-slate-900 bg-sky-50/60 border-l border-slate-200">PWA and app engineering in-house</p></div>
+    <div class="grid grid-cols-2 border-t border-slate-200 text-xs sm:text-sm"><p class="p-3 sm:p-4 text-slate-500">Slow handoffs between vendors</p><p class="p-3 sm:p-4 font-semibold text-slate-900 bg-sky-50/60 border-l border-slate-200">Landing pages initialised in 48 to 72 hours</p></div>
+  </div>
+  <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
+   <a href="#onboard" class="bg-slate-900 text-white font-bold min-h-[52px] px-8 rounded-2xl shadow-xl flex items-center justify-center">See how this works for your brand</a>
+   <a href="https://wa.me/254794723064?text=Hello%20Marketking,%20I%27d%20like%20to%20book%20a%20call.%20What%20times%20are%20available%3F" target="_blank" rel="noopener" class="min-h-[52px] px-8 rounded-2xl border border-slate-300 font-bold text-slate-800 flex items-center justify-center">📅 Book a call</a>
+  </div>
+ </div>
+</section>
+
+
+
+<section id="services" class="sec bg-white">
+ <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-12">
+   <span class="badge">Agency capabilities</span>
+   <h2 class="h2">Pick a discipline or run the full show</h2>
+   <p class="text-slate-600 mt-2 text-sm sm:text-base">Tap a tab to see how each team works.</p>
+  </div>
+  <div class="relative max-w-4xl mx-auto">
+   <div aria-hidden="true" class="pointer-events-none absolute -top-6 left-4 w-40 h-40 rounded-full bg-sky-300/50 blur-3xl"></div>
+   <div aria-hidden="true" class="pointer-events-none absolute top-10 right-6 w-44 h-44 rounded-full bg-indigo-300/40 blur-3xl"></div>
+   <div id="tabNav" role="tablist" class="relative glass-tabs flex gap-1 overflow-x-auto md:flex-wrap md:justify-center mb-6"></div>
+  </div>
+  <div class="max-w-3xl mx-auto glass-panel p-5 sm:p-10 relative overflow-hidden" id="tabPanel"><div id="tabBg" class="absolute inset-0 -z-0" aria-hidden="true"></div><div id="tabContent" class="relative" role="tabpanel" aria-live="polite"></div></div>
+ </div>
+</section>
+
+<section id="roi" class="py-12 sm:py-20 bg-white border-b border-sky-100">
+ <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="glass rounded-3xl p-5 sm:p-12 shadow-xl border border-sky-200">
+   <div class="text-center max-w-2xl mx-auto mb-8">
+    <span class="badge">Growth planner</span>
+    <h2 class="h2">Budget and daily action plan</h2>
+    <p class="text-slate-600 text-sm mt-2">Drag the slider to see an illustrative revenue figure and the daily tasks we would run at that budget.</p>
+   </div>
+   <div class="mb-8 max-w-xl mx-auto bg-white p-5 rounded-2xl border border-sky-200 text-center">
+    <label for="spendRange" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-3">Monthly ad &amp; growth spend: <span id="spendVal" class="text-sky-600 font-extrabold text-lg">150,000</span> KES</label>
+    <input type="range" id="spendRange" min="50000" max="1000000" step="25000" value="150000" class="w-full h-10 accent-sky-600 cursor-pointer">
+    <div class="flex justify-between text-xs font-bold text-slate-500 mt-1"><span>50K</span><span>1M KES</span></div>
+   </div>
+   <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-8 items-start">
+    <div class="bg-gradient-to-br from-sky-600 to-indigo-600 text-white p-6 rounded-2xl shadow-lg text-center">
+     <p class="text-xs font-bold uppercase tracking-wider text-sky-100">Illustrative monthly revenue</p>
+     <p id="returnVal" class="text-3xl font-black mt-2">KES 675,000</p>
+     <p class="text-xs text-sky-100 mt-2">Example only, based on a 4.5x return on ad spend. Real results depend on your market, offer and creative.</p>
+    </div>
+    <div class="lg:col-span-2 bg-white p-5 sm:p-8 rounded-2xl border border-sky-200">
+     <h3 class="font-extrabold text-slate-900 text-lg mb-3">📋 Your daily action goals</h3>
+     <ul id="actionPlanList" class="space-y-3 text-sm text-slate-700"></ul>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="giveaway" class="sec bg-white">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="text-center max-w-2xl mx-auto mb-10">
+   <span class="badge">Free giveaways 🎁</span>
+   <h2 class="h2">Download our free growth toolkits</h2>
+   <p class="text-slate-600 mt-2 text-sm sm:text-base">Templates and framework guides for Kenyan founders.</p>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-8">
+   <div class="card flex flex-col justify-between bg-sky-50/50"><div><div class="w-12 h-12 bg-sky-600 text-white rounded-2xl flex items-center justify-center text-xl mb-5">📊</div><h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">Nairobi B2B Sales &amp; Traffic Planner</h3><p class="text-slate-600 text-sm leading-relaxed mb-6">A spreadsheet template to track daily ad spend, cost per acquisition and conversion rates.</p></div><a href="#onboard" class="claim">Claim free template</a></div>
+   <div class="card flex flex-col justify-between bg-sky-50/50"><div><div class="w-12 h-12 bg-sky-600 text-white rounded-2xl flex items-center justify-center text-xl mb-5">🚀</div><h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">PWA &amp; Landing Page Blueprint</h3><p class="text-slate-600 text-sm leading-relaxed mb-6">Our checklist for building lightweight web apps and landing pages that load fast on mobile data.</p></div><a href="#onboard" class="claim">Claim free blueprint</a></div>
+   <div class="card flex flex-col justify-between bg-sky-50/50"><div><div class="w-12 h-12 bg-sky-600 text-white rounded-2xl flex items-center justify-center text-xl mb-5">💡</div><h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-2">360° Brand Strategy Playbook</h3><p class="text-slate-600 text-sm leading-relaxed mb-6">Define your brand voice, stand out in competitive Nairobi markets and turn lookers into buyers.</p></div><a href="#onboard" class="claim">Claim free playbook</a></div>
+  </div>
+ </div>
+</section>
+
+<section id="team" class="py-14 sm:py-20 bg-white border-b border-sky-100">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="text-center max-w-2xl mx-auto mb-10">
+   <span class="badge">Our crew</span>
+   <h2 class="h2">Multidisciplinary talent in Nairobi</h2>
+   <p class="text-slate-600 mt-2 text-sm sm:text-base">Strategists, developers, designers and traffic engineers under one roof.</p>
+  </div>
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 text-center">
+   <div class="card !p-4 sm:!p-6"><div class="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-full bg-gradient-to-tr from-sky-600 to-indigo-500 flex items-center justify-center text-white font-bold text-lg mb-3">MO</div><h3 class="font-bold text-slate-900">Michael O.</h3><p class="text-xs font-semibold text-sky-700 mt-1">Digital Strategy Lead</p><p class="text-xs text-slate-600 mt-2">Cross-channel growth campaigns and brand positioning.</p></div>
+   <div class="card !p-4 sm:!p-6"><div class="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-full bg-gradient-to-tr from-sky-600 to-emerald-500 flex items-center justify-center text-white font-bold text-lg mb-3">AK</div><h3 class="font-bold text-slate-900">Aisha K.</h3><p class="text-xs font-semibold text-sky-700 mt-1">UX/UI Design Lead</p><p class="text-xs text-slate-600 mt-2">Fluid user experiences and high-conversion web design.</p></div>
+   <div class="card !p-4 sm:!p-6"><div class="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-full bg-gradient-to-tr from-indigo-600 to-purple-500 flex items-center justify-center text-white font-bold text-lg mb-3">CW</div><h3 class="font-bold text-slate-900">Chen W.</h3><p class="text-xs font-semibold text-sky-700 mt-1">Engineering Lead</p><p class="text-xs text-slate-600 mt-2">Progressive Web Apps, platforms and automated funnels.</p></div>
+   <div class="card !p-4 sm:!p-6"><div class="w-16 h-16 sm:w-20 sm:h-20 mx-auto rounded-full bg-gradient-to-tr from-pink-600 to-rose-500 flex items-center justify-center text-white font-bold text-lg mb-3">FZ</div><h3 class="font-bold text-slate-900">Fatima Z.</h3><p class="text-xs font-semibold text-sky-700 mt-1">PR &amp; Content Strategist</p><p class="text-xs text-slate-600 mt-2">Corporate communications, earned press and community.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="stacks" class="sec bg-white">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="max-w-2xl mb-8">
+   <span class="badge">Flagship project 🚀</span>
+   <h2 class="h2">Case study: Stacks</h2>
+   <p class="text-slate-600 mt-2 text-sm sm:text-base">Built by Marketking as a location-based AR experience and token marketplace.</p>
+  </div>
+  <div class="bg-slate-900 rounded-3xl p-5 sm:p-12 text-white shadow-2xl grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+   <div>
+    <span class="text-xs font-semibold text-sky-400">stacks.co.ke</span>
+    <h3 class="text-2xl sm:text-3xl font-extrabold mt-2">Location-based AR gaming &amp; token marketplace</h3>
+    <p class="text-slate-300 mt-4 leading-relaxed text-sm sm:text-base">Stacks merges augmented reality with real-world token drops and M-Pesa integration, with a fixed maximum supply of 73,232,321 coins and instant player bonuses.</p>
+    <div class="mt-6 grid grid-cols-2 gap-4 border-t border-slate-700 pt-5">
+     <div><p class="text-2xl sm:text-3xl font-black text-sky-400">73.2M</p><p class="text-xs text-slate-300 mt-1">Fixed max coin supply</p></div>
+     <div><p class="text-2xl sm:text-3xl font-black text-sky-400">PWA</p><p class="text-xs text-slate-300 mt-1">Mobile web architecture</p></div>
+    </div>
+   </div>
+   <div class="bg-slate-950 p-4 sm:p-6 rounded-2xl border border-slate-800">
+    <div id="stacksVideoWrap" class="rounded-xl overflow-hidden mb-4 border border-slate-800"><video autoplay muted loop playsinline preload="metadata" class="w-full h-auto"><source src="stacks-gameplay.mp4" type="video/mp4" onerror="document.getElementById('stacksVideoWrap').style.display='none'"></video></div>
+    <div class="flex justify-between gap-2 text-xs text-slate-300 items-center"><span>Powered by Marketking</span><span class="text-sky-300 font-bold bg-sky-950 px-3 py-1 rounded-full border border-sky-800">Active &amp; scaling</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="faq" class="py-14 sm:py-20 bg-white border-b border-sky-100">
+ <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="text-center mb-8"><span class="badge">Got questions?</span><h2 class="h2">Frequently asked questions</h2></div>
+  <div class="space-y-3">
+   <details class="bg-sky-50/50 border border-sky-200 rounded-2xl p-4 sm:p-6"><summary class="font-bold text-slate-900 flex justify-between items-center gap-3 cursor-pointer">How fast can Marketking launch a campaign or website?<span class="chev transition-transform shrink-0">▼</span></summary><p class="text-slate-600 text-sm mt-3 leading-relaxed">Most landing pages and client briefs are initialised within 48 to 72 hours after intake approval, depending on custom requirements.</p></details>
+   <details class="bg-sky-50/50 border border-sky-200 rounded-2xl p-4 sm:p-6"><summary class="font-bold text-slate-900 flex justify-between items-center gap-3 cursor-pointer">Do you work with startups and established enterprises in Kenya?<span class="chev transition-transform shrink-0">▼</span></summary><p class="text-slate-600 text-sm mt-3 leading-relaxed">Yes. From solo founders launching platforms like Stacks to enterprise retail brands, we scale to fit your growth stage.</p></details>
+   <details class="bg-sky-50/50 border border-sky-200 rounded-2xl p-4 sm:p-6"><summary class="font-bold text-slate-900 flex justify-between items-center gap-3 cursor-pointer">How do I reach the team directly?<span class="chev transition-transform shrink-0">▼</span></summary><p class="text-slate-600 text-sm mt-3 leading-relaxed">Call or WhatsApp +254 794 723 064, or email <a class="text-sky-700 font-bold underline" href="mailto:agency@marketking.co.ke">agency@marketking.co.ke</a>.</p></details>
+  </div>
+ </div>
+</section>
+
+
+
+<section id="tools" class="py-14 sm:py-20 bg-sky-50 border-b border-sky-100"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+ <div class="text-center max-w-2xl mx-auto mb-6"><span class="badge">Free tools &amp; AI agents</span><h2 class="h2">Built for Kenyan hustlers</h2></div>
+ <div class="mk-gift">🎁 Create a free account and get 250 credits. Use them to unlock the AI agents. No wallet, no top-ups: extra credits only come with a service purchase.</div>
+ <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+  <a class="card block" href="/tools/jikuze.html"><div class="text-3xl">🤖</div><h3 class="font-extrabold mt-2">Jikuze Growth Agent</h3><p class="text-sm text-slate-600 mt-1">Capital plan and 90-day estimate for your business.</p><span class="badge mt-3">Unlock · 150 credits</span></a>
+  <a class="card block" href="/tools/jikuze.html#hooks"><div class="text-3xl">✍️</div><h3 class="font-extrabold mt-2">Hook &amp; Status Writer</h3><p class="text-sm text-slate-600 mt-1">Ad lines and WhatsApp status in Sheng, Swahili or English.</p><span class="badge mt-3">Unlock · 100 credits</span></a>
+  <a class="card block" href="/tools/poster.html"><div class="text-3xl">🧊</div><h3 class="font-extrabold mt-2">3D Poster Maker</h3><p class="text-sm text-slate-600 mt-1">Make a tilting 3D poster and download it. No sign-up.</p><span class="badge mt-3">Always free</span></a>
+  <a class="card block" href="/tools/academy.html"><div class="text-3xl">🎓</div><h3 class="font-extrabold mt-2">Chuo cha Bizna</h3><p class="text-sm text-slate-600 mt-1">Business basics in Swahili or English. Earn XP and a certificate.</p><span class="badge mt-3">Always free</span></a>
+  <a class="card block" href="/tools/qr.html"><div class="text-3xl">🔗</div><h3 class="font-extrabold mt-2">QR &amp; WhatsApp Links</h3><p class="text-sm text-slate-600 mt-1">Trackable links and print-ready QR codes.</p><span class="badge mt-3">Free account</span></a>
+  <a class="card block" href="/tools/lens.html"><div class="text-3xl">📷</div><h3 class="font-extrabold mt-2">MtaaLens</h3><p class="text-sm text-slate-600 mt-1">Preview your ad on a real wall using your phone camera.</p><span class="badge mt-3">Always free</span></a>
+ </div></div></section>
+
+<section id="plans" class="py-14 sm:py-20 bg-white border-b border-sky-100">
+ <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="text-center max-w-2xl mx-auto mb-10"><span class="badge">Plans</span><h2 class="h2">Start free. Grow with us.</h2></div>
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-5 items-stretch">
+   <div class="card border-2 !border-sky-500 relative"><span class="badge absolute -top-3 left-4 !bg-red-500 !text-white !border-red-500">Open now</span><h3 class="font-extrabold text-lg mt-2">Free</h3><p class="text-3xl font-extrabold mt-1">KES 0</p><p class="text-xs text-slate-500">250 credits when you sign up</p>
+    <ul class="text-sm text-slate-700 mt-4 space-y-2"><li>✓ Unlock the AI agents with credits</li><li>✓ 3D Poster Maker, always free</li><li>✓ Academy, QR links, MtaaLens</li><li>✓ No wallet, no top-ups</li></ul><a href="/tools/jikuze.html" class="mk-cta mt-5 inline-flex w-full items-center justify-center min-h-[48px] rounded-2xl bg-sky-600 text-white font-bold">Start free</a></div>
+   <div class="card relative" style="opacity:.5;pointer-events:none" aria-label="Coming soon"><span class="badge absolute -top-3 left-4">Coming soon</span><h3 class="font-extrabold text-lg mt-2">Hustler</h3><p class="text-3xl font-extrabold mt-1" style="filter:blur(6px)">KES 000</p><ul class="text-sm mt-4 space-y-2" style="filter:blur(4px)"><li>✓ More runs every day</li><li>✓ More tracked links</li><li>✓ Priority support</li></ul></div>
+   <div class="card relative" style="opacity:.5;pointer-events:none" aria-label="Coming soon"><span class="badge absolute -top-3 left-4">Coming soon</span><h3 class="font-extrabold text-lg mt-2">Growth Pro</h3><p class="text-3xl font-extrabold mt-1" style="filter:blur(6px)">KES 000</p><ul class="text-sm mt-4 space-y-2" style="filter:blur(4px)"><li>✓ Campaign reports</li><li>✓ Team access</li><li>✓ Exports</li></ul></div>
+   <div class="card relative" style="opacity:.5;pointer-events:none" aria-label="Coming soon"><span class="badge absolute -top-3 left-4">Coming soon</span><h3 class="font-extrabold text-lg mt-2">Agency</h3><p class="text-3xl font-extrabold mt-1" style="filter:blur(6px)">KES 000</p><ul class="text-sm mt-4 space-y-2" style="filter:blur(4px)"><li>✓ Many clients</li><li>✓ White label</li><li>✓ Dedicated help</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="voice" class="py-14 sm:py-20 text-white" style="background:radial-gradient(circle at 80% 0,rgba(2,132,199,.5),transparent 50%),#0f172a">
+ <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-8 items-center">
+  <div><span class="badge">New service</span><h2 class="h2 !text-white !text-left" style="text-align:left">Your brand, in its own voice.</h2>
+   <p class="text-sky-100 mt-3">We build custom Brand Voice Models for ads, phone menus, explainers and social video. Always with the voice owner's written consent.</p>
+   <button id="voiceBtn" class="mk-cta mt-6 inline-flex items-center justify-center min-h-[52px] px-7 rounded-2xl bg-sky-600 text-white font-bold">Request a brand voice →</button></div>
+  <div class="rounded-3xl p-5" style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18)">
+   <label for="vTxt" class="text-xs font-bold uppercase tracking-wider text-sky-200">Try a script</label>
+   <textarea id="vTxt" rows="3" maxlength="200" class="w-full mt-2 rounded-xl p-3 text-slate-900" style="min-height:90px">Karibu! Your brand, in its own voice.</textarea>
+   <div class="flex gap-2 mt-3 flex-wrap"><select id="vSty" class="rounded-xl p-3 text-slate-900 flex-1" style="min-height:48px"><option value="warm">Warm</option><option value="hype">Energetic</option><option value="calm">Calm</option></select><button id="vGo" class="min-h-[48px] px-5 rounded-xl bg-red-500 text-white font-bold">▶ Hear it</button></div>
+   <div id="vWave" class="mk-wave mt-4" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <p class="text-xs text-sky-200 mt-2">This preview uses your device's built-in voice. A custom brand voice sounds different and is made just for you.</p></div>
+ </div></section>
+
+<section id="pilot" class="mk-pilot py-14 sm:py-24">
+ <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="text-center max-w-2xl mx-auto">
+   <span class="badge">Risk-free start</span>
+   <h2 class="h2 !text-white">15-Day Free Pilot</h2>
+   <p class="text-sky-100 mt-3">Test Marketking on one real goal before you commit. We set it up, run it, and show you the numbers.</p>
+  </div>
+  <div class="grid sm:grid-cols-3 gap-4 mt-10 text-left">
+   <div class="pill"><b class="text-2xl">01</b><h3 class="font-extrabold mt-1">Brief</h3><p class="text-sm text-sky-100 mt-1">Tell us your product, audience and one target (leads, sales or followers).</p></div>
+   <div class="pill"><b class="text-2xl">02</b><h3 class="font-extrabold mt-1">Run</h3><p class="text-sm text-sky-100 mt-1">We launch a focused campaign on the channel most likely to move that number.</p></div>
+   <div class="pill"><b class="text-2xl">03</b><h3 class="font-extrabold mt-1">Report</h3><p class="text-sm text-sky-100 mt-1">Day 15: a plain report on what worked, what it cost, and what to scale.</p></div>
+  </div>
+  <div class="text-center mt-10"><a href="#onboard" id="pilotBtn" class="mk-cta inline-flex items-center justify-center min-h-[56px] px-8 rounded-2xl bg-sky-600 text-white font-bold shadow-xl">Claim my free pilot →</a></div>
+ </div>
+</section>
+
+<section id="margin" class="py-14 sm:py-20 bg-white border-b border-sky-100">
+ <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 mk-calc">
+  <div class="text-center mb-8"><span class="badge">Free tool</span><h2 class="h2">M-Pesa &amp; Delivery Margin Calculator</h2>
+  <p class="text-slate-600 mt-2 text-sm">Find your real profit per order and the most you can spend on ads to break even.</p></div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+   <label class="lbl">Selling price (KES)<input id="mc_price" type="number" inputmode="decimal" value="1500"></label>
+   <label class="lbl">Cost of goods (KES)<input id="mc_cost" type="number" inputmode="decimal" value="800"></label>
+   <label class="lbl">Delivery / rider (KES)<input id="mc_ship" type="number" inputmode="decimal" value="150"></label>
+   <label class="lbl">Payment fee (%)<input id="mc_fee" type="number" inputmode="decimal" step="0.1" value="0.5"></label>
+  </div>
+  <p class="text-xs text-slate-500 mt-2">Check the current Safaricom Till/Paybill rate for your tariff and enter it above.</p>
+  <div class="grid grid-cols-2 gap-4 mt-6">
+   <div class="mk-res"><div class="text-xs uppercase tracking-wider text-sky-200">Profit per order</div><div id="mc_profit" class="text-3xl font-extrabold mt-1">-</div></div>
+   <div class="mk-res"><div class="text-xs uppercase tracking-wider text-sky-200">Max ad spend per sale</div><div id="mc_be" class="text-3xl font-extrabold mt-1">-</div></div>
+  </div>
+  <p id="mc_note" class="text-center text-sm font-semibold mt-4 text-slate-700"></p>
+ </div>
+</section>
+
+<section id="onboard" class="py-14 sm:py-24 bg-white border-b border-sky-100">
+ <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+  <div class="bg-white rounded-3xl p-5 sm:p-12 shadow-2xl border border-sky-200">
+   <div class="text-center mb-8">
+    <span class="badge">Start a project</span>
+    <h2 class="h2">Send us your brief</h2>
+    <p class="text-slate-600 mt-2 text-sm">Fill in the form or email <a href="mailto:agency@marketking.co.ke" class="text-sky-700 font-bold underline">agency@marketking.co.ke</a>.</p>
+   </div>
+   <form id="intakeForm" class="space-y-5">
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+     <div><label for="client_name" class="lbl">Your name *</label><input id="client_name" required autocomplete="name" class="inp" placeholder="John Doe"></div>
+     <div><label for="client_email" class="lbl">Business email *</label><input type="email" inputmode="email" autocomplete="email" id="client_email" required class="inp" placeholder="client@brand.co.ke"></div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+     <div><label for="company_name" class="lbl">Company name *</label><input id="company_name" required autocomplete="organization" class="inp" placeholder="Your Brand Ltd"></div>
+     <div><label for="service_type" class="lbl">Primary service *</label><select id="service_type" class="inp"></select></div>
+    </div>
+    <div><label for="project_scope" class="lbl">Project scope &amp; objectives *</label><textarea id="project_scope" rows="4" required class="inp" placeholder="Goals, target audience, budget range and timeline"></textarea></div>
+    <button type="submit" class="w-full bg-sky-600 text-white font-bold min-h-[56px] rounded-2xl shadow-xl shadow-sky-600/30">Send brief by email</button>
+    <a href="https://wa.me/254794723064?text=Hello%20Marketking,%20I%27d%20like%20to%20book%20a%20call.%20What%20times%20are%20available%3F" target="_blank" rel="noopener" class="flex items-center justify-center min-h-[52px] rounded-2xl border border-slate-300 font-bold text-slate-800">📅 Book a call</a>
+    <p id="formStatus" class="text-center text-sm font-semibold text-sky-700 hidden" role="status">Your email app should now open with the brief filled in. Press send to deliver it. No email app? Message us on WhatsApp instead.</p>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<a href="https://wa.me/254794723064?text=Hello%20Marketking,%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="hidden md:flex fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-400 text-white w-14 h-14 rounded-full shadow-2xl items-center justify-center text-2xl">💬</a>
+
+<button type="button" id="toTop" class="totop" aria-label="Back to top">↑</button>
+
+<!-- Mobile action bar -->
+<div class="dock md:hidden fixed bottom-0 inset-x-0 z-50 px-3 pt-2.5 grid grid-cols-3 gap-2" style="padding-bottom:calc(.625rem + env(safe-area-inset-bottom,0px))">
+ <a href="tel:+254794723064" class="dock-btn dock-call">📞 Call</a>
+ <a href="https://wa.me/254794723064?text=Hello%20Marketking,%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="dock-btn dock-wa">💬 WhatsApp</a>
+ <a href="#onboard" class="dock-btn dock-brief">Brief</a>
+</div>
+
+<footer id="contact" class="bg-white text-slate-900 py-12 sm:py-16 border-t border-slate-200">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+  <div>
+   <span class="text-2xl font-extrabold tracking-tight">market<span class="text-black">King</span><span class="text-red-500">.</span></span>
+   <p class="text-slate-600 text-xs mt-2 font-medium">Undeniable Presence. Unmatched Growth.</p>
+   <p class="text-slate-700 text-xs mt-4">Marketking HQ, 5th Floor, Delta Towers, Nairobi, Kenya</p>
+  </div>
+  <div class="text-sm text-slate-700 space-y-1">
+   <h4 class="text-slate-900 font-bold text-xs mb-2">Direct contacts</h4>
+   <p><a href="mailto:agency@marketking.co.ke" class="text-sky-700 font-semibold inline-block py-2 break-all">agency@marketking.co.ke</a></p>
+   <p><a href="mailto:info@marketking.co.ke" class="text-sky-700 font-semibold inline-block py-2 break-all">info@marketking.co.ke</a></p>
+   <p><a href="mailto:sales@marketking.co.ke" class="text-sky-700 font-semibold inline-block py-2 break-all">sales@marketking.co.ke</a></p>
+   <p><a href="tel:+254794723064" class="text-sky-700 font-semibold inline-block py-2">+254 794 723 064</a> · <a href="https://wa.me/254794723064" class="text-sky-700 font-semibold inline-block py-2">WhatsApp</a></p>
+  </div>
+  <div class="flex flex-col md:items-end gap-5">
+   <div class="flex gap-3">
+    <a href="#" aria-label="LinkedIn" class="w-11 h-11 rounded-full bg-white border border-slate-300 flex items-center justify-center text-slate-800">in</a>
+    <a href="#" aria-label="X (Twitter)" class="w-11 h-11 rounded-full bg-white border border-slate-300 flex items-center justify-center text-slate-800">𝕏</a>
+    <a href="#" aria-label="Instagram" class="w-11 h-11 rounded-full bg-white border border-slate-300 flex items-center justify-center text-slate-800">📸</a>
+   </div>
+   <p class="text-xs text-slate-500">&copy; 2026 Marketking.co.ke. All rights reserved.</p>
+  </div>
+ </div>
+</footer>
+
+<script>
+var LANG="en",activeTab=0;
+var S=[
+["Brand Strategy & Identity","Brand voice, positioning, audience personas and visual identity, plus campaign concepts for TV, radio, print and billboards, and content production: video, design, copy and photography.","Creative"],
+["Media Planning & Buying","Ad space across digital, TV, radio and outdoor. Programmatic and performance marketing with real-time bidding, tracked through audience analytics and ROI reporting.","Media"],
+["Web, App & PWA Engineering","Fast, mobile-first websites, apps and Progressive Web Apps. E-commerce stores and retail media, customer portals, and CRM systems for loyalty programs and personalised messaging.","Digital"],
+["Data & AI","Identity resolution that links customer profiles across touchpoints without third-party cookies, and predictive AI that spots trends and tailors ads to each audience.","Data"],
+["PR & Reputation","Corporate communications, crisis management, earned press coverage and influencer partnerships that protect and build how the public sees you.","PR"],
+["Events, Sponsorships & Healthcare","Brand activations, launches, conferences and pop-up experiences. Sponsorship deals with sports, entertainment and festivals. Healthcare marketing that meets advertising regulations.","Experience"],
+["Brand Voice Models","A custom voice for your brand, built for ads, phone menus (IVR), explainers and social video. Every voice model is made with the written consent of the voice owner, and you keep a clear licence for how it is used.","Audio"]];
+var ON="tab-on",OFF="tab-off";
+var tabNav=document.getElementById("tabNav"),tabContent=document.getElementById("tabContent"),sel=document.getElementById("service_type");
+function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+var TABIMG=[["assets/tab-1.jpg","center 45%"],["assets/tab-2.jpg","center"],["assets/tab-3.jpg","center"],["assets/tab-4.jpg","center 38%"],["assets/tab-5.jpg","center 30%"],["assets/tab-6.jpg","center 38%"],["assets/tab-7.jpg","center"]];
+function renderTab(i){var s=(LANG==="sw"?SW:S)[i];var tb=document.getElementById("tabBg"),ti=TABIMG[i];if(tb&&ti){tb.innerHTML='<img src="'+ti[0]+'" alt="" loading="lazy" decoding="async" style="object-position:'+ti[1]+'" onerror="this.remove()">'}tabContent.innerHTML='<span class="inline-block text-xs font-extrabold text-sky-800 bg-sky-200/60 px-3.5 py-1 rounded-full mb-4">'+s[2]+(LANG=="sw"?"":" discipline")+'</span><h3 class="text-xl sm:text-3xl font-extrabold text-slate-900 mb-3">'+esc(s[0])+'</h3><p class="text-slate-700 text-base sm:text-lg leading-relaxed">'+esc(s[1])+'</p><div class="mt-6 pt-5 border-t border-sky-200/60"><a href="#onboard" class="inline-flex items-center min-h-[44px] text-sm font-bold text-sky-700 underline" data-svc="'+i+'">'+(LANG=="sw"?"Weka huduma hii":"Book this service")+'</a></div>';}
+S.forEach(function(s,i){
+ var b=document.createElement("button");b.type="button";b.setAttribute("role","tab");b.setAttribute("aria-selected",i===0);
+ b.className="tab "+(i===0?ON:OFF);b.textContent=s[0];
+ b.onclick=function(){activeTab=i;Array.from(tabNav.children).forEach(function(x){x.className="tab "+OFF;x.setAttribute("aria-selected",false)});b.className="tab "+ON;b.setAttribute("aria-selected",true);b.scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"});renderTab(i)};
+ tabNav.appendChild(b);
+ var o=document.createElement("option");o.textContent=s[0];sel.appendChild(o);
+});
+var oa=document.createElement("option");oa.textContent="Full 360° package (all services)";sel.appendChild(oa);
+renderTab(0);
+tabContent.addEventListener("click",function(e){var a=e.target.closest("[data-svc]");if(a)sel.selectedIndex=+a.dataset.svc});
+
+var rng=document.getElementById("spendRange"),sv=document.getElementById("spendVal"),rv=document.getElementById("returnVal"),pl=document.getElementById("actionPlanList");
+var P=[
+["🔍 <b>Core setup:</b> Finalise brand positioning and make sure your landing page is mobile-optimised.","📱 <b>Social traffic push:</b> Run targeted geo-fenced ads across Nairobi mobile feeds.","⚡ <b>Daily conversion check:</b> Review inbound leads and answer inquiries within 15 minutes."],
+["📈 <b>Multi-channel scaling:</b> Run programmatic ad bidding and influencer partnerships in parallel.","🧪 <b>A/B funnel testing:</b> Optimise checkout or brief forms to reduce drop-off.","📊 <b>Audience analytics review:</b> Track cost per acquisition daily and shift budget to top ad sets."],
+["🌐 <b>Enterprise growth engine:</b> Deploy a full 360° omnichannel push: PR, billboards, programmatic and PWA scaling.","🤖 <b>AI &amp; data sync:</b> Add identity resolution and predictive customer segmentation.","🏆 <b>Executive review:</b> Weekly strategy session with the Marketking leadership team."]];
+function plan(v){sv.textContent=v.toLocaleString("en-US");rv.textContent="KES "+(v*4.5).toLocaleString("en-US");var t=(LANG==="sw"?PW:P)[v<150000?0:v<500000?1:2];pl.innerHTML=t.map(function(x){return '<li class="flex items-start gap-2">'+x.replace(/^(\S+) /,'<span aria-hidden="true">$1</span> ')+'</li>'}).join("")}
+rng.addEventListener("input",function(){plan(parseInt(this.value))});plan(150000);
+
+var nt=document.getElementById("nairobiTime");
+function tick(){nt.textContent="· "+new Date().toLocaleTimeString("en-US",{timeZone:"Africa/Nairobi",hour:"2-digit",minute:"2-digit",hour12:true})}
+tick();setInterval(tick,30000);
+
+var sp=document.getElementById("scrollProgress"),ticking=false;
+window.addEventListener("scroll",function(){if(ticking)return;ticking=true;requestAnimationFrame(function(){var d=document.documentElement,h=d.scrollHeight-d.clientHeight;sp.style.width=(h>0?d.scrollTop/h*100:0)+"%";ticking=false})},{passive:true});
+
+var mb=document.getElementById("menuBtn"),mn=document.getElementById("mobileNav");
+function menu(open){mn.classList.toggle("hidden",!open);mb.setAttribute("aria-expanded",open);mb.textContent=open?"✕":"☰";mb.setAttribute("aria-label",open?"Close menu":"Open menu")}
+mb.onclick=function(){menu(mn.classList.contains("hidden"))};
+mn.addEventListener("click",function(e){if(e.target.closest("a"))menu(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")menu(false)});
+
+
+document.getElementById("intakeForm").addEventListener("submit",function(e){
+ e.preventDefault();var v=function(i){return document.getElementById(i).value};
+ var st=document.getElementById("formStatus"),btn=e.target.querySelector('button[type=submit]');
+ var payload={name:v("client_name"),email:v("client_email"),company:v("company_name"),service:v("service_type"),scope:v("project_scope"),website:""};
+ function viaEmail(){var b="Name: "+payload.name+"\nEmail: "+payload.email+"\nCompany: "+payload.company+"\nService: "+payload.service+"\n\nScope:\n"+payload.scope;
+  location.href="mailto:agency@marketking.co.ke?subject="+encodeURIComponent("Project brief: "+payload.company)+"&body="+encodeURIComponent(b);
+  st.textContent="Your email app should now open with the brief filled in. Press send to deliver it. No email app? Message us on WhatsApp instead.";st.classList.remove("hidden")}
+ btn.disabled=true;
+ fetch("/api/brief",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)})
+ .then(function(r){if(!r.ok)throw new Error(r.status);e.target.reset();st.textContent="Thank you. We received your brief and will reply within one working day.";if(window.mkConfetti)mkConfetti();st.classList.remove("hidden")})
+ .catch(viaEmail).finally(function(){btn.disabled=false});
+});
+var sl=document.getElementById("slides"),dotsEl=document.getElementById("slDots"),slider=document.getElementById("heroSlider"),N=sl.children.length,cur=0,timer=null;
+var still=window.matchMedia("(prefers-reduced-motion: reduce)").matches,userPaused=false,canHover=window.matchMedia("(hover:hover) and (pointer:fine)").matches;
+for(var k=0;k<N;k++){(function(k){var d=document.createElement("button");d.type="button";d.className="p-2.5";d.setAttribute("aria-label","Go to slide "+(k+1));d.innerHTML='<span class="block h-2.5 rounded-full transition-all"></span>';d.onclick=function(){go(k);play()};dotsEl.appendChild(d)})(k)}
+function go(i){cur=(i+N)%N;sl.style.transform="translateX(-"+cur*100+"%)";Array.from(dotsEl.children).forEach(function(d,j){var b=d.firstChild;b.style.width=j===cur?"26px":"10px";b.style.background=j===cur?"#fff":"rgba(255,255,255,.5)";d.setAttribute("aria-current",j===cur)})}
+function play(){stop();if(!userPaused&&!document.hidden)timer=setInterval(function(){go(cur+1)},5000)}
+function stop(){if(timer){clearInterval(timer);timer=null}}
+document.getElementById("slPrev").onclick=function(){go(cur-1);play()};
+document.getElementById("slNext").onclick=function(){go(cur+1);play()};
+var sp2=document.getElementById("slPause");sp2.onclick=function(){userPaused=!userPaused;sp2.textContent=userPaused?"▶":"❚❚";sp2.setAttribute("aria-label",userPaused?"Play slideshow":"Pause slideshow");userPaused?stop():play()};
+/* hover-pause on real mice only: phones fire an emulated mouseenter after a tap and never a mouseleave, which used to freeze autoplay for good */
+if(canHover){slider.addEventListener("mouseenter",stop);slider.addEventListener("mouseleave",play);slider.addEventListener("focusin",stop);slider.addEventListener("focusout",play)}
+var tx=null,ty=null;slider.addEventListener("touchstart",function(e){tx=e.touches[0].clientX;ty=e.touches[0].clientY;stop()},{passive:true});
+slider.addEventListener("touchcancel",function(){tx=null;play()},{passive:true});
+slider.addEventListener("touchend",function(e){if(tx!==null){var dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))go(cur+(dx<0?1:-1));tx=null}play()},{passive:true});
+document.addEventListener("visibilitychange",function(){document.hidden?stop():play()});
+go(0);play();
+/* ---- Polish: Kiswahili toggle ---- */
+var SW=[["Mkakati wa Chapa na Utambulisho", "Sauti ya chapa, nafasi sokoni, wasifu wa hadhira na utambulisho wa kuona, pamoja na dhana za kampeni za TV, redio, magazeti na mabango, na utayarishaji wa maudhui: video, usanifu, uandishi na upigaji picha.", "Ubunifu"], ["Mipango na Ununuzi wa Vyombo vya Habari", "Nafasi ya matangazo kwenye dijitali, TV, redio na nje. Matangazo ya kiotomatiki na ya utendaji kwa zabuni za papo hapo, yakifuatiliwa kwa uchambuzi wa hadhira na ripoti za faida.", "Vyombo vya Habari"], ["Uhandisi wa Tovuti, Programu na PWA", "Tovuti, programu na Programu za Wavuti (PWA) za haraka zinazoanza na simu. Maduka ya mtandaoni, lango la wateja, na mifumo ya CRM kwa programu za uaminifu na ujumbe binafsi.", "Dijitali"], ["Data na AI", "Kuunganisha wasifu wa wateja katika sehemu mbalimbali bila vidakuzi vya wahusika wengine, na AI ya kutabiri mwenendo na kulenga matangazo kwa kila hadhira.", "Data"], ["PR na Sifa", "Mawasiliano ya kampuni, usimamizi wa migogoro, habari katika vyombo vya habari na ushirikiano na washawishi vinavyolinda na kujenga taswira yako kwa umma.", "PR"], ["Matukio, Udhamini na Afya", "Shughuli za chapa, uzinduzi, mikutano na matukio ya muda. Mikataba ya udhamini na michezo, burudani na sherehe. Uuzaji wa afya unaozingatia kanuni za matangazo.", "Uzoefu"]],PW=[["🔍 <b>Msingi:</b> Kamilisha nafasi ya chapa na hakikisha ukurasa wako unafaa simu.", "📱 <b>Mitandao ya kijamii:</b> Endesha matangazo yaliyolenga maeneo ya Nairobi kwenye simu.", "⚡ <b>Ukaguzi wa kila siku:</b> Pitia wateja wapya na ujibu maswali ndani ya dakika 15."], ["📈 <b>Kupanua njia nyingi:</b> Endesha zabuni za matangazo ya kiotomatiki na ushirikiano na washawishi kwa pamoja.", "🧪 <b>Majaribio ya A/B:</b> Boresha fomu za malipo au maelezo ili kupunguza wanaoondoka.", "📊 <b>Uchambuzi wa hadhira:</b> Fuatilia gharama kwa mteja kila siku na hamisha bajeti kwa matangazo yanayofanya vizuri."], ["🌐 <b>Injini ya ukuaji ya kampuni:</b> Zindua kampeni kamili ya 360°: PR, mabango, matangazo ya kiotomatiki na upanuzi wa PWA.", "🤖 <b>AI na data:</b> Ongeza kuunganisha wasifu wa wateja na ugawaji wa wateja unaotabiriwa.", "🏆 <b>Mapitio ya uongozi:</b> Kikao cha kila wiki cha mkakati na uongozi wa Marketking."]],DICT={"Services": "Huduma", "Growth Planner": "Kipanga Ukuaji", "Free Tools": "Zana Bure", "Why Us": "Kwa Nini Sisi", "Our Crew": "Timu Yetu", "FAQ": "Maswali", "Growth planner": "Kipanga ukuaji", "Free tools": "Zana bure", "Why us": "Kwa nini sisi", "Our crew": "Timu yetu", "Stacks case study": "Kisa cha Stacks", "Start a project": "Anza mradi", "📅 Book a call": "📅 Panga mazungumzo", "Undeniable Presence.": "Uwepo Usiopingika.", "Unmatched Growth.": "Ukuaji Usio na Kifani.", "We run brand, media, tech, data and PR as one synced crew, so your traffic turns into revenue.": "Tunaendesha chapa, vyombo vya habari, teknolojia, data na uhusiano wa umma kama timu moja, ili wageni wa tovuti yako wageuke kuwa mapato.", "Launch your campaign": "Zindua kampeni yako", "Get the free toolkit": "Pata zana bure", "Our flagship project": "Mradi wetu mkuu", "Service disciplines under one roof": "Huduma chini ya paa moja", "Hours or less to initialise a landing page": "Saa au chini ya hapo kuanzisha ukurasa wa kutua", "Minute lead-response protocol": "Dakika kujibu mteja mpya", "Point of contact for your whole project": "Mtu mmoja wa kuwasiliana naye kwa mradi mzima", "Agency capabilities": "Uwezo wa wakala", "Pick a discipline or run the full show": "Chagua huduma au tuendeshe kila kitu", "Tap a tab to see how each team works.": "Gusa kichupo kuona jinsi kila timu inavyofanya kazi.", "Budget and daily action plan": "Bajeti na mpango wa kila siku", "Drag the slider to see an illustrative revenue figure and the daily tasks we would run at that budget.": "Buruta kitelezi kuona makadirio ya mapato na kazi za kila siku tutakazofanya kwa bajeti hiyo.", "Monthly ad & growth spend:": "Matumizi ya kila mwezi ya matangazo na ukuaji:", "Illustrative monthly revenue": "Makadirio ya mapato ya kila mwezi", "Example only, based on a 4.5x return on ad spend. Real results depend on your market, offer and creative.": "Mfano tu, kwa msingi wa faida ya mara 4.5 ya matangazo. Matokeo halisi hutegemea soko lako, ofa yako na ubunifu.", "📋 Your daily action goals": "📋 Malengo yako ya kila siku", "Free giveaways 🎁": "Zawadi bure 🎁", "Download our free growth toolkits": "Pakua zana zetu za ukuaji bure", "Templates and framework guides for Kenyan founders.": "Violezo na miongozo kwa waanzilishi wa Kenya.", "Nairobi B2B Sales & Traffic Planner": "Kipanga Mauzo na Trafiki cha B2B Nairobi", "A spreadsheet template to track daily ad spend, cost per acquisition and conversion rates.": "Kiolezo cha lahajedwali cha kufuatilia matumizi ya matangazo, gharama kwa mteja na viwango vya ubadilishaji.", "Claim free template": "Pata kiolezo bure", "PWA & Landing Page Blueprint": "Mwongozo wa PWA na Ukurasa wa Kutua", "Our checklist for building lightweight web apps and landing pages that load fast on mobile data.": "Orodha yetu ya kujenga programu na kurasa nyepesi zinazofunguka haraka kwa data ya simu.", "Claim free blueprint": "Pata mwongozo bure", "360° Brand Strategy Playbook": "Mwongozo wa Mkakati wa Chapa 360°", "Define your brand voice, stand out in competitive Nairobi markets and turn lookers into buyers.": "Bainisha sauti ya chapa yako, ng'aa katika soko shindani la Nairobi na geuza watazamaji kuwa wanunuzi.", "Claim free playbook": "Pata mwongozo bure", "Why a 360° agency beats six separate vendors": "Kwa nini wakala wa 360° ni bora kuliko wauzaji sita tofauti", "Stop playing telephone between your web developer, social media manager and ad buyer.": "Acha kupitisha ujumbe kati ya msanidi wako wa tovuti, meneja wa mitandao ya kijamii na mnunuzi wa matangazo.", "One strategy, zero gaps": "Mkakati mmoja, bila mapengo", "Creative, media, tech and PR squads work from the same brief.": "Timu za ubunifu, vyombo vya habari, teknolojia na PR hufanya kazi kwa maelekezo yale yale.", "Tracked ROI": "Faida inayofuatiliwa", "Audience analytics tie every shilling spent to revenue growth.": "Uchambuzi wa hadhira huunganisha kila shilingi unayotumia na ukuaji wa mapato.", "One point of contact": "Mtu mmoja wa kuwasiliana naye", "No chasing freelancers. You talk to one dedicated lead.": "Hakuna kuwakimbiza wafanyakazi huru. Unazungumza na kiongozi mmoja aliyejitolea.", "Multidisciplinary talent in Nairobi": "Vipaji vya fani nyingi jijini Nairobi", "Strategists, developers, designers and traffic engineers under one roof.": "Wanamkakati, wasanidi, wabunifu na wahandisi wa trafiki chini ya paa moja.", "Digital Strategy Lead": "Kiongozi wa Mkakati wa Kidijitali", "Cross-channel growth campaigns and brand positioning.": "Kampeni za ukuaji katika majukwaa mengi na nafasi ya chapa.", "UX/UI Design Lead": "Kiongozi wa Usanifu wa UX/UI", "Fluid user experiences and high-conversion web design.": "Uzoefu laini wa watumiaji na usanifu wa tovuti unaobadilisha wageni kuwa wateja.", "Engineering Lead": "Kiongozi wa Uhandisi", "Progressive Web Apps, platforms and automated funnels.": "Programu za wavuti (PWA), majukwaa na mifumo ya kiotomatiki ya kuvutia wateja.", "PR & Content Strategist": "Mwanamkakati wa PR na Maudhui", "Corporate communications, earned press and community.": "Mawasiliano ya kampuni, habari za vyombo vya habari na jamii.", "Flagship project 🚀": "Mradi mkuu 🚀", "Case study: Stacks": "Kisa: Stacks", "Built by Marketking as a location-based AR experience and token marketplace.": "Imejengwa na Marketking kama uzoefu wa AR unaotegemea eneo na soko la tokeni.", "Location-based AR gaming & token marketplace": "Mchezo wa AR unaotegemea eneo na soko la tokeni", "Stacks merges augmented reality with real-world token drops and M-Pesa integration, with a fixed maximum supply of 73,232,321 coins and instant player bonuses.": "Stacks huunganisha uhalisia ulioboreshwa (AR) na tokeni za maeneo halisi na M-Pesa, ikiwa na jumla ya sarafu 73,232,321 zisizobadilika na bonasi za papo hapo kwa wachezaji.", "Fixed max coin supply": "Jumla ya sarafu isiyobadilika", "Mobile web architecture": "Usanifu wa wavuti ya simu", "Powered by Marketking": "Inaendeshwa na Marketking", "Active & scaling": "Inatumika na inakua", "Got questions?": "Una maswali?", "Frequently asked questions": "Maswali yanayoulizwa mara kwa mara", "How fast can Marketking launch a campaign or website?": "Marketking inaweza kuzindua kampeni au tovuti kwa haraka kiasi gani?", "Most landing pages and client briefs are initialised within 48 to 72 hours after intake approval, depending on custom requirements.": "Kurasa nyingi za kutua na maelekezo ya wateja huanzishwa ndani ya saa 48 hadi 72 baada ya kuidhinishwa, kulingana na mahitaji maalum.", "Do you work with startups and established enterprises in Kenya?": "Je, mnafanya kazi na kampuni changa na kubwa nchini Kenya?", "Yes. From solo founders launching platforms like Stacks to enterprise retail brands, we scale to fit your growth stage.": "Ndiyo. Kuanzia waanzilishi binafsi wanaozindua majukwaa kama Stacks hadi chapa kubwa za rejareja, tunajipanga kulingana na hatua yako ya ukuaji.", "How do I reach the team directly?": "Ninawezaje kuwasiliana na timu moja kwa moja?", "Call or WhatsApp +254 794 723 064, or email": "Piga simu au WhatsApp +254 794 723 064, au tuma barua pepe", "Send us your brief": "Tutumie maelezo ya mradi wako", "Fill in the form or email": "Jaza fomu au tuma barua pepe", "Your name *": "Jina lako *", "Business email *": "Barua pepe ya biashara *", "Company name *": "Jina la kampuni *", "Primary service *": "Huduma kuu *", "Project scope & objectives *": "Wigo wa mradi na malengo *", "Send brief by email": "Tuma maelezo kwa barua pepe", "Your email app should now open with the brief filled in. Press send to deliver it. No email app? Message us on WhatsApp instead.": "Programu yako ya barua pepe inapaswa kufunguka na maelezo yamejazwa. Bonyeza tuma. Huna programu ya barua pepe? Tutumie ujumbe kwa WhatsApp.", "Undeniable Presence. Unmatched Growth.": "Uwepo Usiopingika. Ukuaji Usio na Kifani.", "Direct contacts": "Mawasiliano ya moja kwa moja", "Marketking HQ, 5th Floor, Delta Towers, Nairobi, Kenya": "Makao Makuu ya Marketking, Ghorofa ya 5, Delta Towers, Nairobi, Kenya", "© 2026 Marketking.co.ke. All rights reserved.": "© 2026 Marketking.co.ke. Haki zote zimehifadhiwa.", "📞 Call": "📞 Piga simu", "Brief": "Maelezo"},orig=new WeakMap();
+DICT["50% OFF"]="PUNGUZO LA 50%";
+Object.assign(DICT,{"Why Marketking": "Kwa nini Marketking", "Where Marketking leads the market": "Ambapo Marketking inaongoza sokoni", "Most agencies sell one channel. We built the whole engine in-house, so strategy, media, technology and data move together.": "Mawakala wengi huuza njia moja tu. Sisi tumejenga mfumo mzima ndani ya nyumba, ili mkakati, vyombo vya habari, teknolojia na data vitembee pamoja.", "Truly 360°, under one roof": "360° kamili, chini ya paa moja", "Brand, media, web and app engineering, data and AI, PR and events from one team and one brief, not six vendors.": "Chapa, vyombo vya habari, uhandisi wa tovuti na programu, data na AI, PR na matukio kutoka timu moja na maelekezo moja, si wauzaji sita.", "Built for the cookie-free future": "Imejengwa kwa wakati usio na vidakuzi", "Identity resolution links customer profiles across touchpoints without third-party cookies, so your targeting survives privacy changes.": "Kuunganisha wasifu wa wateja katika sehemu mbalimbali bila vidakuzi vya wahusika wengine, ili ulengaji wako udumu mabadiliko ya faragha.", "Predictive AI, not guesswork": "AI ya kutabiri, si kubahatisha", "Predictive models spot trends and tailor ads to each audience, then analytics tie the spend back to revenue.": "Mifumo ya kutabiri hugundua mwenendo na kulenga matangazo kwa kila hadhira, kisha uchambuzi huunganisha matumizi na mapato.", "Mobile-first by engineering": "Simu kwanza, kihandisi", "Fast Progressive Web Apps and mobile-first sites built for how customers browse and pay, including M-Pesa integration.": "Programu za wavuti (PWA) na tovuti za haraka zilizojengwa kwa jinsi wateja wanavyotumia na kulipa, ikiwemo M-Pesa.", "We build products, not just campaigns": "Tunajenga bidhaa, si kampeni tu", "Stacks, our own location-based AR and token marketplace, was designed and engineered in-house. We know growth because we run it.": "Stacks, mchezo wetu wa AR unaotegemea eneo na soko la tokeni, ulisanifiwa na kujengwa ndani ya nyumba. Tunajua ukuaji kwa sababu tunauendesha.", "Healthcare marketing, regulation-ready": "Uuzaji wa afya unaozingatia kanuni", "Campaigns for healthcare brands that meet advertising regulations, so growth never puts compliance at risk.": "Kampeni za chapa za afya zinazozingatia kanuni za matangazo, ili ukuaji usihatarishe uzingatiaji wa sheria.", "Typical multi-vendor setup": "Mfumo wa kawaida wa wauzaji wengi", "Separate teams and freelancers": "Timu tofauti na wafanyakazi huru", "One dedicated lead for everything": "Kiongozi mmoja aliyejitolea kwa kila kitu", "Channels planned in silos": "Kila njia hupangwa peke yake", "One brief shared by creative, media, tech and PR": "Maelekezo moja kwa ubunifu, vyombo vya habari, teknolojia na PR", "Reports on clicks and reach": "Ripoti za mibofyo na ufikiaji", "Spend tied to revenue with audience analytics": "Matumizi yanayohusishwa na mapato kwa uchambuzi wa hadhira", "Web development outsourced": "Uundaji wa tovuti hutolewa nje", "PWA and app engineering in-house": "Uhandisi wa PWA na programu ndani ya nyumba", "Slow handoffs between vendors": "Makabidhiano ya polepole kati ya wauzaji", "Landing pages initialised in 48 to 72 hours": "Kurasa za kutua huanzishwa ndani ya saa 48 hadi 72", "See how this works for your brand": "Ona jinsi hii inavyofanya kazi kwa chapa yako"});
+var PH={project_scope:["Goals, target audience, budget range and timeline","Malengo, hadhira lengwa, bajeti na muda"]};
+function setLang(l){
+ LANG=l;document.documentElement.lang=l==="sw"?"sw":"en";
+ var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode.nodeName;return p==="SCRIPT"||p==="STYLE"?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}}),n;
+ while(n=w.nextNode()){
+  var o=orig.has(n)?orig.get(n):n.nodeValue,k=o.trim();
+  if(!DICT.hasOwnProperty(k))continue;
+  orig.set(n,o);
+  n.nodeValue=l==="sw"?o.replace(k,DICT[k]):o;
+ }
+ Array.from(tabNav.children).forEach(function(b,i){b.textContent=(l==="sw"?SW:S)[i][0]});
+ Array.from(sel.options).forEach(function(o,i){o.textContent=i<S.length?(l==="sw"?SW:S)[i][0]:(l==="sw"?"Kifurushi kamili cha 360° (huduma zote)":"Full 360° package (all services)")});
+ renderTab(activeTab);plan(parseInt(rng.value));
+ document.getElementById("project_scope").placeholder=PH.project_scope[l==="sw"?1:0];
+ document.getElementById("langToggle").textContent=l==="sw"?"EN":"SW";
+ try{localStorage.setItem("mk-lang",l)}catch(e){}
+}
+document.getElementById("langToggle").onclick=function(){setLang(LANG==="sw"?"en":"sw")};
+try{if(localStorage.getItem("mk-lang")==="sw")setLang("sw")}catch(e){}
+
+/* ---- Polish: scroll reveal ---- */
+var rootEl=document.documentElement;
+if(rootEl.classList.contains("js-reveal")){
+ var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");rio.unobserve(e.target)}})},{threshold:.1,rootMargin:"0px 0px -30px 0px"});
+ document.querySelectorAll(".card,details,.glass,#onboard .bg-white,#stacks .bg-slate-900,.badge,.h2").forEach(function(el){
+  el.classList.add("reveal");
+  var idx=Array.prototype.indexOf.call(el.parentNode.children,el);
+  el.style.transitionDelay=Math.min(idx,4)*80+"ms";rio.observe(el);
+ });
+}
+
+/* ---- Polish: counters ---- */
+if(rootEl.classList.contains("js-reveal")){
+ var cio=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(!e.isIntersecting)return;cio.unobserve(e.target);
+  var el=e.target,end=+el.dataset.count,suf=el.dataset.suffix||"",t0=null;
+  (function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1200,1);el.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)})(performance.now());
+ })},{threshold:.6});
+ document.querySelectorAll("[data-count]").forEach(function(el){el.textContent="0"+(el.dataset.suffix||"");cio.observe(el)});
+}
+
+/* ---- Polish: active nav link ---- */
+var navLinks=document.querySelectorAll('header nav a[href^="#"]');
+if("IntersectionObserver" in window){
+ var sio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){navLinks.forEach(function(a){a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id)})}})},{rootMargin:"-35% 0px -55% 0px"});
+ ["services","roi","giveaway","approach","team","stacks","faq","onboard"].forEach(function(id){var el=document.getElementById(id);if(el)sio.observe(el)});
+}
+
+/* ---- Polish: back to top ---- */
+var topBtn=document.getElementById("toTop");
+window.addEventListener("scroll",function(){topBtn.classList.toggle("show",window.scrollY>700)},{passive:true});
+topBtn.onclick=function(){window.scrollTo({top:0,behavior:still?"auto":"smooth"})};
+/* ---- Intro video: muted autoplay while in view, pause when off screen ---- */
+(function(){var v=document.getElementById("introVid");if(!v)return;v.muted=true;v.defaultMuted=true;
+ var inView=false,userPaused=false;
+ function tryPlay(){if(inView&&!userPaused&&!document.hidden){var p=v.play();if(p&&p.catch)p.catch(function(){})}}
+ v.addEventListener("pause",function(){if(inView&&!document.hidden&&!v.ended)userPaused=true});
+ v.addEventListener("play",function(){userPaused=false});
+ if("IntersectionObserver" in window)new IntersectionObserver(function(e){inView=e[0].isIntersecting;if(inView)tryPlay();else{var was=userPaused;v.pause();userPaused=was}},{threshold:.4}).observe(v);
+ else{inView=true;tryPlay()}
+ document.addEventListener("visibilitychange",function(){if(document.hidden){var was=userPaused;v.pause();userPaused=was}else tryPlay()});
+})();
+/* ---- Logo build window (replaces the pixel snake) ---- */
+(function(){
+var TOTAL=14.2;
+var CX=350,CY=908,R=287,DX=1730,DY=943.5,DR=22.5;
+var $=function(i){return document.getElementById("lb-"+i)};
+function clamp(x){return x<0?0:x>1?1:x}
+function seg(t,a,b){return clamp((t-a)/(b-a))}
+function eio(p){return p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2}
+function eo(p){return 1-Math.pow(1-p,3)}
+
+/* build crane geometry once */
+(function(){
+ var g=$("crane"),d="",x0=1888,x1=1932,top=548,base=1214,y;
+ d+="M"+x0+" "+base+"V"+top+"M"+x1+" "+base+"V"+top;
+ for(y=base;y>top+40;y-=56){d+="M"+x0+" "+y+"L"+x1+" "+(y-56)+"M"+x1+" "+y+"L"+x0+" "+(y-56)}
+ d+="M"+(x0-30)+" "+base+"H"+(x1+30);
+ /* jib: top chord y=520, bottom chord y=548 */
+ d+="M1640 548H2020M1640 520H2020M1640 520V548M1640 548L1665 520";
+ for(var x=1665;x<2000;x+=50){d+="M"+x+" 548L"+(x+25)+" 520L"+(x+50)+" 548"}
+ /* mast and ties */
+ d+="M1910 520V462M1910 462L1650 520M1910 462L2010 520";
+ g.innerHTML='<path d="'+d+'"/><rect x="1946" y="548" width="62" height="56" fill="#3c3b39" stroke="none"/><rect x="1890" y="470" width="40" height="28" fill="#fff"/>';
+ var gr=document.createElementNS("http://www.w3.org/2000/svg","line");gr.setAttribute("x1",-70);gr.setAttribute("x2",2080);gr.setAttribute("y1",1214);gr.setAttribute("y2",1214);g.appendChild(gr);
+})();
+
+/* cache dash lengths for straight guide lines and circle */
+var gl=Array.prototype.slice.call(document.querySelectorAll(".gl"));
+gl.forEach(function(el){if(!el.getAttribute("stroke-dasharray")){el.__L=el.getTotalLength?el.getTotalLength():2000}});
+var CIRC=2*Math.PI*R;
+
+var VA=[-70,470,2150,790],VB=[-17.5,567.6,1850,679.7];
+var STAGES=[["Blueprint",0,"Setting out the guide lines: baseline, x-height, ascender and centre axis."],["Foundation",2.6,"A compass sets the circle, then the foundation is poured."],["Framing",5.6,"The wordmark is framed in outline and hatched, letter by letter."],["Casting",7.9,"Concrete rises through the letterforms as the blueprint fades."],["Finishing",10.0,"A crane lowers the final piece, then the tagline is fitted. Build complete."],
+["Miundo ya Sauti ya Chapa","Sauti ya kipekee kwa chapa yako, kwa matangazo, menyu za simu (IVR), video za maelezo na mitandao ya kijamii. Kila muundo wa sauti hutengenezwa kwa idhini ya maandishi ya mwenye sauti.","Sauti"]];
+
+function render(t){
+ var i,p,e;
+ /* blueprint */
+ var bpOp=1-eio(seg(t,8.9,10.3));
+ $("bp").style.opacity=bpOp;
+ $("guides").setAttribute("opacity",1-seg(t,8.9,10.0));
+ gl.forEach(function(el,k){var pp=eo(seg(t,.3+.3*k,1.4+.3*k)),L=el.__L;if(L){el.style.strokeDasharray=L;el.style.strokeDashoffset=L*(1-pp)}else{el.style.opacity=pp*.6}});
+ $("glabels").setAttribute("opacity",seg(t,1.3,2.4));
+ /* foundation: compass draws the circle */
+ p=eio(seg(t,2.6,4.0));
+ var co=$("cOut");co.style.strokeDasharray=CIRC;co.style.strokeDashoffset=CIRC*(1-p);
+ co.setAttribute("opacity",t<2.6?0:1-seg(t,5.0,5.8));
+ var ang=-Math.PI/2+p*2*Math.PI,tx=CX+R*Math.cos(ang),ty=CY+R*Math.sin(ang);
+ $("rad").setAttribute("x2",tx);$("rad").setAttribute("y2",ty);$("tip").setAttribute("cx",tx);$("tip").setAttribute("cy",ty);
+ $("compass").setAttribute("opacity",t<2.5?0:(t<4.0?1:1-seg(t,4.0,4.5)));
+ $("cHatch").setAttribute("opacity",seg(t,3.7,4.3)*.55*(1-seg(t,5.0,5.6)));
+ /* pour circle */
+ p=eio(seg(t,4.3,5.5));var r=$("rPourC");r.setAttribute("x",CX-R-2);r.setAttribute("width",2*R+4);r.setAttribute("y",CY+R+2-(2*R+4)*p);r.setAttribute("height",(2*R+4)*p);
+ /* framing: outline scan */
+ p=seg(t,5.6,7.8);var sc=$("rScan");sc.setAttribute("width",(1100)*eio(p));
+ var sx=620+1100*eio(p);$("scanLine").setAttribute("x1",sx);$("scanLine").setAttribute("x2",sx);
+ $("scanLine").setAttribute("opacity",(t>5.6&&t<7.9)?.9:0);
+ $("wHatch").setAttribute("opacity",seg(t,6.2,7.4)*.6*(1-seg(t,8.6,9.4)));
+ $("wOut").setAttribute("opacity",1-seg(t,9.0,9.8));
+ /* casting: pour letters */
+ p=eio(seg(t,7.9,9.5));var rw=$("rPourW");rw.setAttribute("y",1030-260*p);rw.setAttribute("height",260*p+2);
+ /* crane + dot */
+ var cr=seg(t,9.6,10.4),co2=seg(t,12.1,13.0);
+ var crane=$("crane");crane.setAttribute("opacity",cr*(1-co2));crane.setAttribute("transform","translate("+(560*eio(co2))+" 0)");
+ var dp=eio(seg(t,10.0,11.7)),swing=Math.sin(dp*13)*(1-dp)*16;
+ var dyy=690+(DY-690)*dp,dxx=DX+swing;
+ var dot=$("dot");dot.setAttribute("opacity",seg(t,9.8,10.2));
+ var u=seg(t,11.7,12.2),bump=Math.sin(u*Math.PI)*(1-u*.2);
+ dot.setAttribute("cx",dxx);dot.setAttribute("cy",dyy+(bump>0?DR*.14*bump:0));
+ dot.setAttribute("rx",DR*(1+.12*bump));dot.setAttribute("ry",DR*(1-.14*bump));
+ var cb=$("cable");cb.setAttribute("x1",DX);cb.setAttribute("y1",548);cb.setAttribute("x2",dxx);cb.setAttribute("y2",dyy-DR);
+ cb.setAttribute("opacity",cr*(1-seg(t,11.7,12.2)));
+ var rp=$("ripple");var ru=seg(t,11.7,12.6);rp.setAttribute("r",DR+ru*70);rp.setAttribute("opacity",t<11.7?0:(1-ru)*.8);
+ /* tagline */
+ p=eio(seg(t,11.6,13.2));$("rTag").setAttribute("width",1130*p);
+ /* camera */
+ var cp=eio(seg(t,11.8,13.6)),vb=[0,1,2,3].map(function(k){return VA[k]+(VB[k]-VA[k])*cp});
+ $("svg").setAttribute("viewBox",vb.join(" "));
+ /* stage label */
+ var si=0;for(i=0;i<STAGES.length;i++)if(t>=STAGES[i][1])si=i;
+ if(t>=TOTAL-.05)si=4;
+ $("tag").textContent="0"+(si+1)+" / "+STAGES[si][0];$("tag").className=bpOp<.5?"done":"";
+}
+
+
+/* player: plays when scrolled into view, holds on the finished logo, tap to replay */
+var stage=document.getElementById("lbStage"),TT=0,playing=false,seen=false,vis=false,last=0;
+var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function start(){TT=0;playing=true;last=performance.now()}
+function tick(now){requestAnimationFrame(tick);
+ if(playing&&vis&&!document.hidden){TT+=Math.min((now-last)/1000,.1);if(TT>=TOTAL){TT=TOTAL;playing=false;stage.setAttribute("aria-label","marketKing logo. Tap to replay the build.")}render(TT)}
+ last=now}
+stage.addEventListener("click",function(){if(!playing)start()});
+stage.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&!playing){e.preventDefault();start()}});
+if("IntersectionObserver" in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis&&!seen){seen=true;if(reduce){TT=TOTAL;render(TOTAL)}else start()}},{threshold:.35}).observe(stage);
+else{vis=true;seen=true;start()}
+render(0);requestAnimationFrame(function(n){last=n;tick(n)});
+})();
+</script>
+<script id="mk-extra">
+(function(){
+ var g=function(i){return parseFloat(document.getElementById(i).value)||0},f=function(n){return"KES "+Math.round(n).toLocaleString("en-KE")};
+ function calc(){var p=g("mc_price"),pr=p-g("mc_cost")-g("mc_ship")-p*g("mc_fee")/100;
+  document.getElementById("mc_profit").textContent=f(pr);document.getElementById("mc_be").textContent=f(Math.max(pr,0));
+  document.getElementById("mc_note").textContent=pr<=0?"You lose money on each order. Fix price or costs before running ads.":"Keep your cost per sale below "+f(pr)+" or ads will lose money.";
+  try{fetch("/api/event",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({kind:"margin_calc",detail:{p:p}})}).catch(function(){})}catch(e){}}
+ var t;["mc_price","mc_cost","mc_ship","mc_fee"].forEach(function(i){document.getElementById(i).addEventListener("input",function(){clearTimeout(t);t=setTimeout(calc,600);var p=g("mc_price"),pr=p-g("mc_cost")-g("mc_ship")-p*g("mc_fee")/100;document.getElementById("mc_profit").textContent=f(pr);document.getElementById("mc_be").textContent=f(Math.max(pr,0))})});
+ calc();
+ document.getElementById("pilotBtn").addEventListener("click",function(){var s=document.getElementById("project_scope");if(s&&!s.value)s.value="15-Day Free Pilot request. Goal: "});
+})();
+</script>
+<script>if("serviceWorker" in navigator)addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})</script>
+<script id="mk-fun-js">
+(function(){var $=function(i){return document.getElementById(i)},RM=matchMedia("(prefers-reduced-motion:reduce)").matches,B=window.MK_PARTNERS_BASE||"assets/partners/";
+/* partner carousel (add real logos as files named below; until then a wordmark shows) */
+var P=[["Stacks","stacks.png"],["Jogger","jogger.png"],["TecPac Kenya","tecpac.png"],["Jikuze AI","jikuze.png"],["VoxStudios","voxstudios.png"]],T=$("mkLogos");
+if(T)for(var r=0;r<2;r++)P.forEach(function(p){var d=document.createElement("div");d.className="mk-logo";if(r)d.setAttribute("aria-hidden","true");var i=new Image();i.alt=p[0];i.loading="lazy";i.onerror=function(){var w=document.createElement("span");w.className="mk-word";w.textContent=p[0];d.replaceChild(w,i)};i.src=B+p[1];d.appendChild(i);T.appendChild(d)});
+/* hero: typing line + floating emoji */
+var h1=document.querySelector("h1"),hero=h1&&h1.closest("section");
+if(h1){h1.insertAdjacentHTML("afterend",'<p class="mk-rot">We build <b id="mkRot"></b><span class="mk-caret"></span></p>');var W=["brands people remember.","voices that sound like you.","3D posters in minutes.","AI agents that grow sales.","campaigns that move Nairobi."],wi=0,ci=0,del=0,el=$("mkRot");
+ (function tick(){var w=W[wi];if(RM){el.textContent=w;return}ci+=del?-1:1;el.textContent=w.slice(0,ci);var t=del?35:65;if(!del&&ci===w.length){del=1;t=1500}else if(del&&ci===0){del=0;wi=(wi+1)%W.length;t=300}setTimeout(tick,t)})()}
+if(hero&&!RM){hero.classList.add("mk-hero");["🎯","📣","🎙️","🚀","✨","📈","🧊"].forEach(function(e,i){var s=document.createElement("span");s.className="mk-float";s.textContent=e;s.style.cssText="left:"+(6+i*14)+"%;top:"+(10+(i*37)%70)+"%;animation-delay:"+(-i*1.3)+"s";hero.appendChild(s)})}
+/* live service tabs: auto-advance with a progress bar; pause on hover or touch */
+var nav=$("tabNav"),tabs=nav?[].slice.call(nav.querySelectorAll(".tab")):[],cur=0,tm,bar,vis=false;
+if(tabs.length&&!RM){bar=document.createElement("div");bar.className="mk-prog";nav.parentNode.insertBefore(bar,nav.nextSibling);
+ var run=function(){clearTimeout(tm);bar.style.animation="none";void bar.offsetWidth;if(!vis)return;bar.style.animation="mkprog 6s linear forwards";tm=setTimeout(function(){cur=(cur+1)%tabs.length;tabs[cur].click();run()},6000)},stop=function(){clearTimeout(tm);bar.style.animation="none"};
+ tabs.forEach(function(t,i){t.addEventListener("click",function(){cur=i})});
+ var box=$("services");box.addEventListener("pointerenter",stop);box.addEventListener("pointerleave",run);box.addEventListener("focusin",stop);box.addEventListener("touchstart",function(){stop();setTimeout(run,12000)},{passive:true});
+ new IntersectionObserver(function(e){vis=e[0].isIntersecting;vis?run():stop()},{threshold:.3}).observe(box)}
+/* scroll reveal */
+var rv=document.querySelectorAll(".card,section h2,.mk-pilot .pill");
+if("IntersectionObserver"in window&&!RM){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("mk-in");io.unobserve(e.target)}})},{threshold:.12});rv.forEach(function(n){n.classList.add("mk-rv");io.observe(n)})}
+/* 3D tilt on tool cards (mouse devices) */
+if(!RM&&matchMedia("(hover:hover)").matches)document.querySelectorAll("#tools .card").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.transform="perspective(700px) rotateY("+((e.clientX-r.left)/r.width-.5)*12+"deg) rotateX("+(-((e.clientY-r.top)/r.height-.5))*12+"deg) translateY(-6px)"});c.addEventListener("pointerleave",function(){c.style.transform=""})});
+/* confetti */
+window.mkConfetti=function(){if(RM)return;var c=document.createElement("canvas");c.style.cssText="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99";c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);var x=c.getContext("2d"),C=["#0284c7","#ef4444","#0f172a","#38bdf8","#f59e0b"],p=[];for(var i=0;i<110;i++)p.push({x:innerWidth/2,y:innerHeight*.6,vx:(Math.random()-.5)*16,vy:-Math.random()*16-4,s:5+Math.random()*7,c:C[i%5],r:Math.random()*6});var f=0;(function a(){x.clearRect(0,0,c.width,c.height);p.forEach(function(q){q.vy+=.4;q.x+=q.vx;q.y+=q.vy;q.r+=.2;x.save();x.translate(q.x,q.y);x.rotate(q.r);x.fillStyle=q.c;x.fillRect(-q.s/2,-q.s/2,q.s,q.s*.6);x.restore()});if(++f<110)requestAnimationFrame(a);else c.remove()})()};
+/* voice demo (device voice; custom models are made by the team) */
+var wv=$("vWave"),go=$("vGo");if(go&&"speechSynthesis"in window){go.onclick=function(){var u=new SpeechSynthesisUtterance($("vTxt").value),m={warm:[.95,.9],hype:[1.15,1.25],calm:[.85,.8]}[$("vSty").value];u.rate=m[0];u.pitch=m[1];u.onstart=function(){wv.classList.add("talking")};u.onend=u.onerror=function(){wv.classList.remove("talking")};speechSynthesis.cancel();speechSynthesis.speak(u)}}else if(go){go.textContent="Preview not supported here"}
+var vb=$("voiceBtn");if(vb)vb.onclick=function(){var s=$("service_type");if(s)for(var k=0;k<s.options.length;k++)if(/Brand Voice/.test(s.options[k].text)){s.selectedIndex=k}var t=$("project_scope");if(t&&!t.value)t.value="Brand Voice Model request. Brand, use (ads / IVR / video) and language: ";location.hash="#onboard"};
+})();
+</script>
+</body>
+</html>

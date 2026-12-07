@@ -1,0 +1,42 @@
+<script>var MK_API="https://app.marketking.co.ke";var MK_PARTNERS_BASE="/img/partners/";</script>
+<script id="mk-extra">
+(function(){
+ var g=function(i){return parseFloat(document.getElementById(i).value)||0},f=function(n){return"KES "+Math.round(n).toLocaleString("en-KE")};
+ function calc(){var p=g("mc_price"),pr=p-g("mc_cost")-g("mc_ship")-p*g("mc_fee")/100;
+  document.getElementById("mc_profit").textContent=f(pr);document.getElementById("mc_be").textContent=f(Math.max(pr,0));
+  document.getElementById("mc_note").textContent=pr<=0?"You lose money on each order. Fix price or costs before running ads.":"Keep your cost per sale below "+f(pr)+" or ads will lose money.";
+  try{fetch(MK_API+"/api/event",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({kind:"margin_calc",detail:{p:p}})}).catch(function(){})}catch(e){}}
+ var t;["mc_price","mc_cost","mc_ship","mc_fee"].forEach(function(i){document.getElementById(i).addEventListener("input",function(){clearTimeout(t);t=setTimeout(calc,600);var p=g("mc_price"),pr=p-g("mc_cost")-g("mc_ship")-p*g("mc_fee")/100;document.getElementById("mc_profit").textContent=f(pr);document.getElementById("mc_be").textContent=f(Math.max(pr,0))})});
+ calc();
+ document.getElementById("pilotBtn").addEventListener("click",function(){var s=document.getElementById("project_scope");if(s&&!s.value)s.value="15-Day Free Pilot request. Goal: "});
+})();
+</script>
+<script id="mk-fun-js">
+(function(){var $=function(i){return document.getElementById(i)},RM=matchMedia("(prefers-reduced-motion:reduce)").matches,B=window.MK_PARTNERS_BASE||"assets/partners/";
+/* partner carousel (add real logos as files named below; until then a wordmark shows) */
+var P=[["Stacks","stacks.png"],["Jogger","jogger.png"],["TecPac Kenya","tecpac.png"],["Jikuze AI","jikuze.png"],["VoxStudios","voxstudios.png"]],T=$("mkLogos");
+if(T)for(var r=0;r<2;r++)P.forEach(function(p){var d=document.createElement("div");d.className="mk-logo";if(r)d.setAttribute("aria-hidden","true");var i=new Image();i.alt=p[0];i.loading="lazy";i.onerror=function(){var w=document.createElement("span");w.className="mk-word";w.textContent=p[0];d.replaceChild(w,i)};i.src=B+p[1];d.appendChild(i);T.appendChild(d)});
+/* hero: typing line + floating emoji */
+var h1=document.querySelector("h1"),hero=h1&&h1.closest("section");
+if(h1){h1.insertAdjacentHTML("afterend",'<p class="mk-rot">We build <b id="mkRot"></b><span class="mk-caret"></span></p>');var W=["brands people remember.","voices that sound like you.","3D posters in minutes.","AI agents that grow sales.","campaigns that move Nairobi."],wi=0,ci=0,del=0,el=$("mkRot");
+ (function tick(){var w=W[wi];if(RM){el.textContent=w;return}ci+=del?-1:1;el.textContent=w.slice(0,ci);var t=del?35:65;if(!del&&ci===w.length){del=1;t=1500}else if(del&&ci===0){del=0;wi=(wi+1)%W.length;t=300}setTimeout(tick,t)})()}
+if(hero&&!RM){hero.classList.add("mk-hero");["🎯","📣","🎙️","🚀","✨","📈","🧊"].forEach(function(e,i){var s=document.createElement("span");s.className="mk-float";s.textContent=e;s.style.cssText="left:"+(6+i*14)+"%;top:"+(10+(i*37)%70)+"%;animation-delay:"+(-i*1.3)+"s";hero.appendChild(s)})}
+/* live service tabs: auto-advance with a progress bar; pause on hover or touch */
+var nav=$("tabNav"),tabs=nav?[].slice.call(nav.querySelectorAll(".tab")):[],cur=0,tm,bar,vis=false;
+if(tabs.length&&!RM){bar=document.createElement("div");bar.className="mk-prog";nav.parentNode.insertBefore(bar,nav.nextSibling);
+ var run=function(){clearTimeout(tm);bar.style.animation="none";void bar.offsetWidth;if(!vis)return;bar.style.animation="mkprog 6s linear forwards";tm=setTimeout(function(){cur=(cur+1)%tabs.length;tabs[cur].click();run()},6000)},stop=function(){clearTimeout(tm);bar.style.animation="none"};
+ tabs.forEach(function(t,i){t.addEventListener("click",function(){cur=i})});
+ var box=$("services");box.addEventListener("pointerenter",stop);box.addEventListener("pointerleave",run);box.addEventListener("focusin",stop);box.addEventListener("touchstart",function(){stop();setTimeout(run,12000)},{passive:true});
+ new IntersectionObserver(function(e){vis=e[0].isIntersecting;vis?run():stop()},{threshold:.3}).observe(box)}
+/* scroll reveal */
+var rv=document.querySelectorAll(".card,section h2,.mk-pilot .pill");
+if("IntersectionObserver"in window&&!RM){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("mk-in");io.unobserve(e.target)}})},{threshold:.12});rv.forEach(function(n){n.classList.add("mk-rv");io.observe(n)})}
+/* 3D tilt on tool cards (mouse devices) */
+if(!RM&&matchMedia("(hover:hover)").matches)document.querySelectorAll("#tools .card").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.transform="perspective(700px) rotateY("+((e.clientX-r.left)/r.width-.5)*12+"deg) rotateX("+(-((e.clientY-r.top)/r.height-.5))*12+"deg) translateY(-6px)"});c.addEventListener("pointerleave",function(){c.style.transform=""})});
+/* confetti */
+window.mkConfetti=function(){if(RM)return;var c=document.createElement("canvas");c.style.cssText="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99";c.width=innerWidth;c.height=innerHeight;document.body.appendChild(c);var x=c.getContext("2d"),C=["#0284c7","#ef4444","#0f172a","#38bdf8","#f59e0b"],p=[];for(var i=0;i<110;i++)p.push({x:innerWidth/2,y:innerHeight*.6,vx:(Math.random()-.5)*16,vy:-Math.random()*16-4,s:5+Math.random()*7,c:C[i%5],r:Math.random()*6});var f=0;(function a(){x.clearRect(0,0,c.width,c.height);p.forEach(function(q){q.vy+=.4;q.x+=q.vx;q.y+=q.vy;q.r+=.2;x.save();x.translate(q.x,q.y);x.rotate(q.r);x.fillStyle=q.c;x.fillRect(-q.s/2,-q.s/2,q.s,q.s*.6);x.restore()});if(++f<110)requestAnimationFrame(a);else c.remove()})()};
+/* voice demo (device voice; custom models are made by the team) */
+var wv=$("vWave"),go=$("vGo");if(go&&"speechSynthesis"in window){go.onclick=function(){var u=new SpeechSynthesisUtterance($("vTxt").value),m={warm:[.95,.9],hype:[1.15,1.25],calm:[.85,.8]}[$("vSty").value];u.rate=m[0];u.pitch=m[1];u.onstart=function(){wv.classList.add("talking")};u.onend=u.onerror=function(){wv.classList.remove("talking")};speechSynthesis.cancel();speechSynthesis.speak(u)}}else if(go){go.textContent="Preview not supported here"}
+var vb=$("voiceBtn");if(vb)vb.onclick=function(){var s=$("service_type");if(s)for(var k=0;k<s.options.length;k++)if(/Brand Voice/.test(s.options[k].text)){s.selectedIndex=k}var t=$("project_scope");if(t&&!t.value)t.value="Brand Voice Model request. Brand, use (ads / IVR / video) and language: ";location.hash="#onboard"};
+})();
+</script>

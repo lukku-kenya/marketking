@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0284c7"><link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="/tools/tools.css"><title>Free 3D Poster Maker | Marketking</title>
+<style>.stage{perspective:1000px;display:flex;justify-content:center}#cv{width:100%;max-width:420px;height:auto;border-radius:16px;box-shadow:0 30px 60px -20px rgba(2,132,199,.55);transition:transform .15s ease-out;transform-style:preserve-3d;background:#0f172a}.sw{display:flex;gap:8px;flex-wrap:wrap}.sw button{width:44px;height:44px;border-radius:50%;border:3px solid #fff;outline:2px solid #cbd5e1;cursor:pointer}.sw button.on{outline-color:var(--sky)}.grid2{display:grid;grid-template-columns:1fr;gap:20px}@media(min-width:820px){.grid2{grid-template-columns:420px 1fr}main{max-width:980px}}</style></head><body><header class="top"><a class="logo" href="/">market<span style="color:#000">King</span><i>.</i></a><nav><a href="/tools/jikuze.html">Jikuze AI</a><a href="/tools/poster.html" class="on">3D Poster</a><a href="/tools/academy.html">Academy</a><a href="/tools/qr.html">QR Links</a><a href="/tools/lens.html">MtaaLens</a></nav><button id="acct">Account</button></header>
+<main><h1>3D Poster Maker</h1><p class="sub">Free, no sign-up, nothing leaves your phone. Type, pick a style, tilt it, download.</p>
+<div class="grid2"><div class="stage" id="stage"><canvas id="cv" width="1080" height="1350"></canvas></div>
+<div class="card"><label for="hd">Headline</label><input id="hd" value="BIG SALE THIS SATURDAY" maxlength="40"><label for="tg">Tagline</label><input id="tg" value="Fresh stock. Fair prices. Nairobi." maxlength="60">
+<div class="row"><div><label for="br">Brand</label><input id="br" value="Your Brand" maxlength="24"></div><div><label for="cta">Button</label><input id="cta" value="WhatsApp 0712 345 678" maxlength="28"></div></div>
+<label>Style</label><div class="sw" id="sw"></div><label for="dp">3D depth</label><input id="dp" type="range" min="0" max="40" value="22">
+<label class="btn alt" style="display:inline-flex;text-transform:none;font-size:1rem;letter-spacing:0;margin-top:14px">Add a photo or logo<input id="im" type="file" accept="image/*" class="hide"></label>
+<button class="btn" id="dl">Download PNG</button><p class="muted">Move your mouse (or finger) over the poster to tilt it. The download is flat and print-ready at 1080×1350.</p></div></div></main>
+<script src="/tools/tools.js"></script>
+<script>
+const P=[["#0f172a","#0284c7","#ffffff","#ef4444"],["#7f1d1d","#ef4444","#fff7ed","#f59e0b"],["#052e2b","#10b981","#ecfdf5","#facc15"],["#3b0764","#ec4899","#fdf2f8","#38bdf8"]];
+let pi=0,photo=null;const cv=document.getElementById("cv"),x=cv.getContext("2d"),$=i=>document.getElementById(i);
+P.forEach((p,i)=>{const b=document.createElement("button");b.style.background="linear-gradient(135deg,"+p[0]+","+p[1]+")";b.setAttribute("aria-label","Style "+(i+1));b.onclick=()=>{pi=i;draw()};$("sw").appendChild(b)});
+function shade(h,a){const n=parseInt(h.slice(1),16),f=v=>Math.max(0,Math.min(255,v+a));return"rgb("+f(n>>16)+","+f((n>>8)&255)+","+f(n&255)+")"}
+function wrap(t,w){const out=[];let l="";t.split(" ").forEach(wd=>{const s=l?l+" "+wd:wd;if(x.measureText(s).width>w&&l){out.push(l);l=wd}else l=s});if(l)out.push(l);return out}
+function draw(){const[bg,ac,tx,hi]=P[pi],W=1080,H=1350,d=+$("dp").value;
+ [...$("sw").children].forEach((b,i)=>b.classList.toggle("on",i===pi));
+ let g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,bg);g.addColorStop(1,shade(bg,-30));x.fillStyle=g;x.fillRect(0,0,W,H);
+ [[880,220,380,ac,.35],[120,1120,300,hi,.3],[940,900,160,tx,.12]].forEach(c=>{x.globalAlpha=c[4];x.fillStyle=c[3];x.beginPath();x.arc(c[0],c[1],c[2],0,7);x.fill()});x.globalAlpha=1;
+ x.textBaseline="alphabetic";x.textAlign="left";x.font="800 70px system-ui,sans-serif";x.fillStyle=hi;x.fillText($("br").value.toUpperCase(),80,130);
+ let fs=190;x.font="900 "+fs+"px system-ui,Impact,sans-serif";let lines=wrap($("hd").value.toUpperCase(),W-200);
+ while(lines.length>4&&fs>90){fs-=14;x.font="900 "+fs+"px system-ui,Impact,sans-serif";lines=wrap($("hd").value.toUpperCase(),W-200)}
+ let y=290;lines.forEach(l=>{for(let i=d;i>0;i--){x.fillStyle=shade(ac,-70+i*2);x.fillText(l,90+i*.9,y+i*.9)}
+  x.fillStyle=tx;x.fillText(l,90,y);x.fillStyle="rgba(255,255,255,.25)";x.fillRect(90,y-fs*.78,W,6);y+=fs*.95});
+ x.font="600 54px system-ui,sans-serif";x.fillStyle=tx;wrap($("tg").value,W-180).forEach((l,i)=>x.fillText(l,90,y+40+i*66));
+ if(photo){const s=Math.min(520/photo.width,520/photo.height);const w=photo.width*s,h=photo.height*s,px=W-w-90,py=H-h-260;x.save();x.shadowColor="rgba(0,0,0,.5)";x.shadowBlur=50;x.shadowOffsetY=30;x.fillStyle="#fff";x.beginPath();x.roundRect(px-14,py-14,w+28,h+28,34);x.fill();x.restore();x.save();x.beginPath();x.roundRect(px,py,w,h,24);x.clip();x.drawImage(photo,px,py,w,h);x.restore()}
+ x.font="800 50px system-ui,sans-serif";const cw=x.measureText($("cta").value).width+90;x.save();x.shadowColor="rgba(0,0,0,.45)";x.shadowBlur=30;x.shadowOffsetY=16;x.fillStyle=hi;x.beginPath();x.roundRect(90,H-200,cw,110,55);x.fill();x.restore();
+ x.fillStyle=bg;x.fillText($("cta").value,135,H-128)}
+["hd","tg","br","cta","dp"].forEach(i=>$(i).oninput=draw);
+$("im").onchange=e=>{const f=e.target.files[0];if(!f)return;const im=new Image();im.onload=()=>{photo=im;draw()};im.src=URL.createObjectURL(f)};
+const st=$("stage");st.onpointermove=e=>{const r=cv.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;cv.style.transform="rotateY("+px*18+"deg) rotateX("+(-py*18)+"deg)"};
+st.onpointerleave=()=>cv.style.transform="";
+$("dl").onclick=()=>cv.toBlob(b=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="marketking-poster.png";a.click()});
+draw();
+</script></body></html>

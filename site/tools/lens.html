@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0284c7"><link rel="manifest" href="/manifest.json"><link rel="stylesheet" href="/tools/tools.css"><title>MtaaLens | Marketking</title><style>#stage{position:relative;width:100%;max-width:420px;aspect-ratio:3/4;margin:0 auto;background:#0f172a;border-radius:20px;overflow:hidden;touch-action:none}#stage video,#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#bb{position:absolute;left:50%;top:40%;width:60%;transform:translate(-50%,-50%);background:#0f172a;color:#fff;border:3px solid #fff;border-radius:10px;padding:10px;text-align:center;cursor:grab;box-shadow:0 10px 30px rgba(0,0,0,.5)}#bb b{display:block;font-size:1.1em}#bb span{display:inline-block;margin-top:6px;background:#ef4444;border-radius:999px;padding:3px 12px;font-size:.75em;font-weight:700}</style></head><body>
+<header class="top"><a class="logo" href="/">market<span style="color:#000">King</span><i>.</i></a><nav><a href="/tools/jikuze.html" class="">Jikuze AI</a><a href="/tools/poster.html" class="">3D Poster</a><a href="/tools/academy.html" class="">Academy</a><a href="/tools/qr.html" class="">QR Links</a><a href="/tools/lens.html" class="on">MtaaLens</a></nav><button id="acct">Account</button></header>
+<main><h1>MtaaLens</h1><p class="sub">Point your camera at a wall, shopfront or street, drop your ad on it, and save the preview. Great for showing a client or a landlord.</p>
+<div id="stage"><video id="vid" playsinline muted></video><img id="photo" class="hide" alt=""><div id="bb"><b id="bh">Your Brand</b><div id="bs">Fresh. Fast. Nairobi.</div><span id="bc">Order on WhatsApp</span></div></div>
+<div class="card" style="margin-top:16px"><div class="row"><div><label for="th">Headline</label><input id="th" value="Your Brand" maxlength="30"></div><div><label for="ts">Sub-line</label><input id="ts" value="Fresh. Fast. Nairobi." maxlength="40"></div></div>
+<label for="tc">Button text</label><input id="tc" value="Order on WhatsApp" maxlength="24"><label for="sz">Size</label><input id="sz" type="range" min="25" max="95" value="60">
+<button class="btn" id="cam">Start camera</button> <label class="btn alt" style="text-transform:none;font-size:1rem;letter-spacing:0;margin-bottom:0">Or use a photo<input id="up" type="file" accept="image/*" class="hide"></label>
+<button class="btn alt" id="snap">Save preview image</button><p id="err"></p><p class="muted">Drag the ad to place it. Camera needs https or localhost; if blocked, upload a photo instead.</p></div></main>
+<script src="/tools/tools.js"></script>
+<script>
+const $=i=>document.getElementById(i),st=$("stage"),bb=$("bb"),vid=$("vid"),ph=$("photo");let pos={x:.5,y:.4},drag=null,live=false;
+function sync(){$("bh").textContent=$("th").value;$("bs").textContent=$("ts").value;$("bc").textContent=$("tc").value;bb.style.width=$("sz").value+"%";bb.style.left=pos.x*100+"%";bb.style.top=pos.y*100+"%";bb.style.fontSize=(st.clientWidth/420*16)+"px"}
+["th","ts","tc","sz"].forEach(i=>$(i).oninput=sync);addEventListener("resize",sync);sync();
+bb.onpointerdown=e=>{drag=true;bb.setPointerCapture(e.pointerId)};bb.onpointerup=()=>drag=false;
+bb.onpointermove=e=>{if(!drag)return;const r=st.getBoundingClientRect();pos.x=Math.min(.95,Math.max(.05,(e.clientX-r.left)/r.width));pos.y=Math.min(.95,Math.max(.05,(e.clientY-r.top)/r.height));sync()};
+$("cam").onclick=async()=>{try{const s=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"}},audio:false});vid.srcObject=s;await vid.play();vid.classList.remove("hide");ph.classList.add("hide");live=true;$("err").textContent=""}
+ catch(e){$("err").className="msg";$("err").textContent="Camera unavailable here. Upload a photo instead."}};
+$("up").onchange=e=>{const f=e.target.files[0];if(!f)return;ph.src=URL.createObjectURL(f);ph.classList.remove("hide");vid.classList.add("hide");live=false};
+function cover(ctx,el,w,h,ew,eh){const s=Math.max(w/ew,h/eh),dw=ew*s,dh=eh*s;ctx.drawImage(el,(w-dw)/2,(h-dh)/2,dw,dh)}
+$("snap").onclick=()=>{const W=900,H=1200,c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");x.fillStyle="#0f172a";x.fillRect(0,0,W,H);
+ if(live&&vid.videoWidth)cover(x,vid,W,H,vid.videoWidth,vid.videoHeight);else if(!ph.classList.contains("hide")&&ph.naturalWidth)cover(x,ph,W,H,ph.naturalWidth,ph.naturalHeight);
+ const bw=W*$("sz").value/100,cx=pos.x*W,cy=pos.y*H,f=W/420*16,bh=f*5.2;
+ x.fillStyle="#0f172a";x.strokeStyle="#fff";x.lineWidth=6;x.beginPath();x.roundRect(cx-bw/2,cy-bh/2,bw,bh,16);x.fill();x.stroke();x.textAlign="center";x.fillStyle="#fff";
+ x.font="800 "+f*1.1+"px system-ui";x.fillText($("th").value,cx,cy-f*.9,bw-30);x.font="500 "+f+"px system-ui";x.fillText($("ts").value,cx,cy+f*.1,bw-30);
+ x.fillStyle="#ef4444";const cw=Math.min(bw-40,x.measureText($("tc").value).width+f*2.2);x.beginPath();x.roundRect(cx-cw/2,cy+f*.7,cw,f*1.6,f);x.fill();x.fillStyle="#fff";x.font="700 "+f*.8+"px system-ui";x.fillText($("tc").value,cx,cy+f*1.75,cw-10);
+ x.font="700 "+f*.8+"px system-ui";x.globalAlpha=.8;x.textAlign="right";x.fillText("marketking.co.ke",W-24,H-24);
+ const a=document.createElement("a");a.download="mtaalens-preview.png";a.href=c.toDataURL("image/png");a.click()};
+</script></body></html>
